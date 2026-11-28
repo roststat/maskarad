@@ -1,0 +1,47 @@
+{
+  "checkedAt": "2026-11-28T19:36:22.627Z",
+  "rows": [
+    {
+      "source": "/prazdniki/detskiy-sad",
+      "target": "/kejsy/prazdnik-v-detskom-sadu",
+      "status": 200,
+      "linked": true
+    },
+    {
+      "source": "/prazdniki/detskiy-sad",
+      "target": "/podboroki/prazdniki-dlya-detey-3-4-goda",
+      "status": 200,
+      "linked": true
+    },
+    {
+      "source": "/prazdniki/detskiy-den-rozhdeniya",
+      "target": "/podboroki/prazdnik-dlya-devochki",
+      "status": 200,
+      "linked": true
+    },
+    {
+      "source": "/prazdniki/detskiy-den-rozhdeniya",
+      "target": "/podboroki/prazdniki-dlya-detey-11-13-let",
+      "status": 200,
+      "linked": true
+    },
+    {
+      "source": "/prazdniki/shkolnyy-prazdnik",
+      "target": "/prazdniki/obrazovatelnyy-detskiy-prazdnik",
+      "status": 200,
+      "linked": true
+    },
+    {
+      "source": "/spektakli/novogodnyy-ekspress",
+      "target": "/spektakli/lednikovyy-period",
+      "status": 200,
+      "linked": true
+    },
+    {
+      "source": "/prazdniki/novogodniy-detskiy-prazdnik",
+      "target": "/stati/detskiy-prazdnik-zimoy",
+      "status": 200,
+      "linked": true
+    }
+  ]
+}

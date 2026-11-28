@@ -1,0 +1,123 @@
+- banner:
+  - button "Главное меню":
+  - link "Google Search Console":
+    - /url: ./search-console?resource_id=sc-domain%3Amaskarad-teatr.ru
+  - search:
+    - textbox [disabled]: Проверка всех URL на ресурсе maskarad-teatr.ru
+    - combobox "Проверка всех URL на ресурсе maskarad-teatr.ru"
+    - button "Поиск":
+  - button "Справка":
+    - generic: help_outline
+  - tooltip: Справка
+  - button "Пользовательские настройки":
+    - generic: manage_accounts
+  - tooltip: Пользовательские настройки
+  - button "Сообщения":
+    - generic: notifications
+  - tooltip: Сообщения
+  - button "Приложения Google":
+  - 'button "Аккаунт Google: Art Agency (mintallart@gmail.com)"':
+- dialog "navigational drawer":
+  - navigation "Основной":
+    - button "Ресурс":
+      - img "значок сайта"
+      - combobox "maskarad-teatr.ru"
+      - generic: 
+    - link "Обзор":
+      - /url: ./search-console?resource_id=sc-domain%3Amaskarad-teatr.ru
+      - generic: home
+      - generic: Обзор
+    - link "Статистика":
+      - /url: ./search-console/performance/insights?resource_id=sc-domain%3Amaskarad-teatr.ru
+      - generic: lightbulb_2
+      - generic: Статистика
+    - link "Эффективность":
+      - /url: ./search-console/performance/search-analytics?resource_id=sc-domain%3Amaskarad-teatr.ru
+      - generic: trending_up
+      - generic: Эффективность
+    - button "Раздел \"Эффективность\" в отчете":
+      - generic: keyboard_arrow_down
+    - button "Проверка URL":
+      - generic: search
+      - generic: Проверка URL
+    - generic: Индексирование
+    - button "Раздел \"Индексирование\" в отчете" [expanded]:
+      - generic: keyboard_arrow_up
+    - link "Страницы":
+      - /url: ./search-console/index?resource_id=sc-domain%3Amaskarad-teatr.ru
+      - generic: file_copy
+      - generic: Страницы
+    - link "Видео":
+      - /url: ./search-console/video-index?resource_id=sc-domain%3Amaskarad-teatr.ru
+      - generic: video_library
+      - generic: Видео
+    - link "Файлы Sitemap":
+      - /url: ./search-console/sitemaps?resource_id=sc-domain%3Amaskarad-teatr.ru
+      - generic: account_tree
+      - generic: Файлы Sitemap
+    - link "Удаления":
+      - /url: ./search-console/removals?resource_id=sc-domain%3Amaskarad-teatr.ru
+      - generic: visibility_off
+      - generic: Удаления
+    - generic: Качество
+    - button "Раздел \"Качество\" в отчете" [expanded]:
+      - generic: keyboard_arrow_up
+    - link "Core Web Vitals":
+      - /url: ./search-console/core-web-vitals?resource_id=sc-domain%3Amaskarad-teatr.ru
+      - generic: speed
+      - generic: Core Web Vitals
+    - link "HTTPS":
+      - /url: ./search-console/https?resource_id=sc-domain%3Amaskarad-teatr.ru
+      - generic: lock
+      - generic: HTTPS
+    - generic: Улучшения
+    - button "Раздел \"Улучшения\" в отчете" [expanded]:
+      - generic: keyboard_arrow_up
+    - link "Строки навигации":
+      - /url: ./search-console/r/breadcrumbs?resource_id=sc-domain%3Amaskarad-teatr.ru
+      - generic: layers
+      - generic: Строки навигации
+    - link "Страница профиля":
+      - /url: ./search-console/r/profile-page?resource_id=sc-domain%3Amaskarad-teatr.ru
+      - generic: layers
+      - generic: Страница профиля
+    - generic: Проблемы безопасности и меры, принятые вручную
+    - button "Раздел \"Проблемы безопасности и меры, принятые вручную\" в отчете" [expanded]:
+      - generic: keyboard_arrow_up
+    - link "Меры, принятые вручную":
+      - /url: ./search-console/manual-actions?resource_id=sc-domain%3Amaskarad-teatr.ru
+      - generic: flag
+      - generic: Меры, принятые вручную
+    - link "Проблемы безопасности" [active]:
+      - /url: ./search-console/security-issues?resource_id=sc-domain%3Amaskarad-teatr.ru
+      - generic: security
+      - generic: Проблемы безопасности
+    - link "Отчет о ссылках":
+      - /url: ./search-console/links?resource_id=sc-domain%3Amaskarad-teatr.ru
+      - generic: link_2
+      - generic: Ссылки
+    - link "Достижения":
+      - /url: ./search-console/achievements?resource_id=sc-domain%3Amaskarad-teatr.ru
+      - generic: trophy
+      - generic: Достижения
+    - link "Настройки":
+      - /url: ./search-console/settings?resource_id=sc-domain%3Amaskarad-teatr.ru
+      - generic: settings
+      - generic: Настройки
+    - button "Отправить отзыв":
+      - generic: feedback
+      - generic: Отправить отзыв
+    - button "Общие сведения о Search Console":
+      - generic: info
+      - generic: Общие сведения о Search Console
+    - link "Конфиденциальность":
+      - /url: https://myaccount.google.com/privacypolicy?hl=ru
+    - link "Условия использования":
+      - /url: https://myaccount.google.com/termsofservice?hl=ru
+- navigation "Строки навигации":
+  - heading "Проблемы безопасности" [level=1]
+- main:
+  - generic: check_circle
+  - generic: Проблем нет
+- generic: Проблемы безопасности
+- generic: Проблемы безопасности

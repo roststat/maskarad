@@ -1,0 +1,84 @@
+{
+  "checkedAt": "2026-11-28T19:30:00.636Z",
+  "site": {
+    "siteUrl": "sc-domain:maskarad-teatr.ru",
+    "permissionLevel": "siteOwner"
+  },
+  "scope": [
+    "https://www.googleapis.com/auth/webmasters.readonly"
+  ],
+  "mcpTools": [
+    "get_site",
+    "list_sitemaps",
+    "query_analytics",
+    "inspect_url"
+  ],
+  "privatePermissions": "0700 directory / 0600 credentials",
+  "domainValidation": "passed",
+  "analytics": {
+    "startDate": "2026-10-13",
+    "endDate": "2026-10-30",
+    "result": {
+      "rows": [
+        {
+          "clicks": 2,
+          "impressions": 64,
+          "ctr": 0.03125,
+          "position": 54.78125
+        }
+      ],
+      "responseAggregationType": "byProperty"
+    }
+  },
+  "sitemaps": {
+    "sitemap": [
+      {
+        "path": "https://maskarad-teatr.ru/sitemap.xml",
+        "lastSubmitted": "2026-10-14T09:47:00.766Z",
+        "isPending": false,
+        "isSitemapsIndex": false,
+        "type": "sitemap",
+        "lastDownloaded": "2026-11-19T06:35:17.137Z",
+        "warnings": "0",
+        "errors": "0",
+        "contents": [
+          {
+            "type": "web",
+            "submitted": "125",
+            "indexed": "0"
+          },
+          {
+            "type": "image",
+            "submitted": "1",
+            "indexed": "0"
+          }
+        ]
+      }
+    ]
+  },
+  "inspection": {
+    "inspectionResult": {
+      "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=sc-domain:maskarad-teatr.ru&id=yQQsPQIiDg5eK-MklBn2Jw&utm_medium=link&utm_source=api",
+      "indexStatusResult": {
+        "verdict": "PASS",
+        "coverageState": "Страница отправлена и проиндексирована",
+        "robotsTxtState": "ALLOWED",
+        "indexingState": "INDEXING_ALLOWED",
+        "lastCrawlTime": "2026-11-24T01:41:28Z",
+        "pageFetchState": "SUCCESSFUL",
+        "googleCanonical": "https://maskarad-teatr.ru/",
+        "userCanonical": "https://maskarad-teatr.ru/",
+        "referringUrls": [
+          "https://maskarad-teatr.ru/detskii-prazdnik/index.html",
+          "https://rankw.ru/s/maskarad-teatr.ru",
+          "http://rankw.ru/s/maskarad-teatr.ru",
+          "https://maskarad-teatr.ru/detskii-prazdnik/"
+        ],
+        "crawledAs": "MOBILE"
+      },
+      "mobileUsabilityResult": {
+        "verdict": "VERDICT_UNSPECIFIED"
+      }
+    }
+  }
+}

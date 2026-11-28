@@ -1,0 +1,4478 @@
+{
+  "startedAt": "2026-11-28T19:27:10.854Z",
+  "checkedAt": "2026-11-28T19:31:44.879Z",
+  "expected": 125,
+  "rows": [
+    {
+      "url": "https://maskarad-teatr.ru/karta-sayta",
+      "inspectionResult": {
+        "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=sc-domain:maskarad-teatr.ru&id=8slnTNNnKysKJkwnoKeRZQ&utm_medium=link&utm_source=api",
+        "indexStatusResult": {
+          "verdict": "PASS",
+          "coverageState": "Страница отправлена и проиндексирована",
+          "robotsTxtState": "ALLOWED",
+          "indexingState": "INDEXING_ALLOWED",
+          "lastCrawlTime": "2026-11-26T23:58:22Z",
+          "pageFetchState": "SUCCESSFUL",
+          "googleCanonical": "https://maskarad-teatr.ru/karta-sayta",
+          "userCanonical": "https://maskarad-teatr.ru/karta-sayta",
+          "referringUrls": [
+            "https://maskarad-teatr.ru/"
+          ],
+          "crawledAs": "MOBILE"
+        },
+        "mobileUsabilityResult": {
+          "verdict": "VERDICT_UNSPECIFIED"
+        },
+        "richResultsResult": {
+          "verdict": "PASS",
+          "detectedItems": [
+            {
+              "richResultType": "Строки навигации",
+              "items": [
+                {
+                  "name": "Без названия"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "url": "https://maskarad-teatr.ru/o-teatre/anastasiya-emelyanova",
+      "inspectionResult": {
+        "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=sc-domain:maskarad-teatr.ru&id=mmP99DENp_kUia4AnDvHcg&utm_medium=link&utm_source=api",
+        "indexStatusResult": {
+          "verdict": "PASS",
+          "coverageState": "Страница отправлена и проиндексирована",
+          "robotsTxtState": "ALLOWED",
+          "indexingState": "INDEXING_ALLOWED",
+          "lastCrawlTime": "2026-11-18T20:06:20Z",
+          "pageFetchState": "SUCCESSFUL",
+          "googleCanonical": "https://maskarad-teatr.ru/o-teatre/anastasiya-emelyanova",
+          "userCanonical": "https://maskarad-teatr.ru/o-teatre/anastasiya-emelyanova",
+          "referringUrls": [
+            "https://www.maskarad-teatr.ru/kontakty"
+          ],
+          "crawledAs": "MOBILE"
+        },
+        "mobileUsabilityResult": {
+          "verdict": "VERDICT_UNSPECIFIED"
+        },
+        "richResultsResult": {
+          "verdict": "PASS",
+          "detectedItems": [
+            {
+              "richResultType": "Строки навигации",
+              "items": [
+                {
+                  "name": "Без названия"
+                }
+              ]
+            },
+            {
+              "richResultType": "",
+              "items": [
+                {
+                  "name": "Анастасия Валерьевна Емельянова",
+                  "issues": [
+                    {
+                      "issueMessage": "dateCreated: недопустимое значение даты/времени.",
+                      "severity": "WARNING"
+                    },
+                    {
+                      "issueMessage": "dateModified: недопустимое значение даты/времени.",
+                      "severity": "WARNING"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "url": "https://maskarad-teatr.ru",
+      "inspectionResult": {
+        "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=sc-domain:maskarad-teatr.ru&id=xiIz2gGDVP4ElhTrJTRENA&utm_medium=link&utm_source=api",
+        "indexStatusResult": {
+          "verdict": "PASS",
+          "coverageState": "Страница отправлена и проиндексирована",
+          "robotsTxtState": "ALLOWED",
+          "indexingState": "INDEXING_ALLOWED",
+          "lastCrawlTime": "2026-11-24T01:41:28Z",
+          "pageFetchState": "SUCCESSFUL",
+          "googleCanonical": "https://maskarad-teatr.ru",
+          "userCanonical": "https://maskarad-teatr.ru/",
+          "referringUrls": [
+            "https://maskarad-teatr.ru/detskii-prazdnik/index.html",
+            "https://rankw.ru/s/maskarad-teatr.ru",
+            "http://rankw.ru/s/maskarad-teatr.ru",
+            "https://maskarad-teatr.ru/detskii-prazdnik/"
+          ],
+          "crawledAs": "MOBILE"
+        },
+        "mobileUsabilityResult": {
+          "verdict": "VERDICT_UNSPECIFIED"
+        }
+      }
+    },
+    {
+      "url": "https://maskarad-teatr.ru/dlya-detey",
+      "inspectionResult": {
+        "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=sc-domain:maskarad-teatr.ru&id=sXRAKUThSbDliCwaKXOaAA&utm_medium=link&utm_source=api",
+        "indexStatusResult": {
+          "verdict": "PASS",
+          "coverageState": "Страница отправлена и проиндексирована",
+          "robotsTxtState": "ALLOWED",
+          "indexingState": "INDEXING_ALLOWED",
+          "lastCrawlTime": "2026-11-16T01:39:47Z",
+          "pageFetchState": "SUCCESSFUL",
+          "googleCanonical": "https://maskarad-teatr.ru/dlya-detey",
+          "userCanonical": "https://maskarad-teatr.ru/dlya-detey",
+          "referringUrls": [
+            "https://maskarad-teatr.ru/"
+          ],
+          "crawledAs": "MOBILE"
+        },
+        "mobileUsabilityResult": {
+          "verdict": "VERDICT_UNSPECIFIED"
+        },
+        "richResultsResult": {
+          "verdict": "PASS",
+          "detectedItems": [
+            {
+              "richResultType": "Строки навигации",
+              "items": [
+                {
+                  "name": "Без названия"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "url": "https://maskarad-teatr.ru/prazdniki/korporativnyy-novogodniy-prazdnik",
+      "inspectionResult": {
+        "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=sc-domain:maskarad-teatr.ru&id=K1UBw7pDB1hbY0THgCY62A&utm_medium=link&utm_source=api",
+        "indexStatusResult": {
+          "verdict": "PASS",
+          "coverageState": "Страница отправлена и проиндексирована",
+          "robotsTxtState": "ALLOWED",
+          "indexingState": "INDEXING_ALLOWED",
+          "lastCrawlTime": "2026-11-16T20:39:04Z",
+          "pageFetchState": "SUCCESSFUL",
+          "googleCanonical": "https://maskarad-teatr.ru/prazdniki/korporativnyy-novogodniy-prazdnik",
+          "userCanonical": "https://maskarad-teatr.ru/prazdniki/korporativnyy-novogodniy-prazdnik",
+          "sitemap": [
+            "https://maskarad-teatr.ru/sitemap.xml"
+          ],
+          "referringUrls": [
+            "https://www.maskarad-teatr.ru/prazdniki/korporativnyy-novogodniy-prazdnik"
+          ],
+          "crawledAs": "MOBILE"
+        },
+        "mobileUsabilityResult": {
+          "verdict": "VERDICT_UNSPECIFIED"
+        },
+        "richResultsResult": {
+          "verdict": "PASS",
+          "detectedItems": [
+            {
+              "richResultType": "Строки навигации",
+              "items": [
+                {
+                  "name": "Без названия"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "url": "https://maskarad-teatr.ru/dlya-vzroslyh",
+      "inspectionResult": {
+        "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=sc-domain:maskarad-teatr.ru&id=Bs_7B3RQ4w8ISggdcStdfQ&utm_medium=link&utm_source=api",
+        "indexStatusResult": {
+          "verdict": "PASS",
+          "coverageState": "Страница отправлена и проиндексирована",
+          "robotsTxtState": "ALLOWED",
+          "indexingState": "INDEXING_ALLOWED",
+          "lastCrawlTime": "2026-10-06T13:36:19Z",
+          "pageFetchState": "SUCCESSFUL",
+          "googleCanonical": "https://maskarad-teatr.ru/dlya-vzroslyh",
+          "userCanonical": "https://maskarad-teatr.ru/dlya-vzroslyh",
+          "sitemap": [
+            "https://maskarad-teatr.ru/sitemap.xml"
+          ],
+          "referringUrls": [
+            "https://maskarad-teatr.ru/"
+          ],
+          "crawledAs": "MOBILE"
+        },
+        "mobileUsabilityResult": {
+          "verdict": "VERDICT_UNSPECIFIED"
+        },
+        "richResultsResult": {
+          "verdict": "PASS",
+          "detectedItems": [
+            {
+              "richResultType": "Строки навигации",
+              "items": [
+                {
+                  "name": "Без названия"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "url": "https://maskarad-teatr.ru/spektakli/zolushka",
+      "inspectionResult": {
+        "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=sc-domain:maskarad-teatr.ru&id=rTZxO-pyRQSwVBqea2DndA&utm_medium=link&utm_source=api",
+        "indexStatusResult": {
+          "verdict": "PASS",
+          "coverageState": "Страница отправлена и проиндексирована",
+          "robotsTxtState": "ALLOWED",
+          "indexingState": "INDEXING_ALLOWED",
+          "lastCrawlTime": "2026-11-27T00:40:43Z",
+          "pageFetchState": "SUCCESSFUL",
+          "googleCanonical": "https://maskarad-teatr.ru/spektakli/zolushka",
+          "userCanonical": "https://maskarad-teatr.ru/spektakli/zolushka",
+          "referringUrls": [
+            "https://www.maskarad-teatr.ru/spektakli/zolushka"
+          ],
+          "crawledAs": "MOBILE"
+        },
+        "mobileUsabilityResult": {
+          "verdict": "VERDICT_UNSPECIFIED"
+        },
+        "richResultsResult": {
+          "verdict": "PASS",
+          "detectedItems": [
+            {
+              "richResultType": "Строки навигации",
+              "items": [
+                {
+                  "name": "Без названия"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "url": "https://maskarad-teatr.ru/dlya-biznesa",
+      "inspectionResult": {
+        "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=sc-domain:maskarad-teatr.ru&id=P1MQbBbBZP1-TtqeCtjuwA&utm_medium=link&utm_source=api",
+        "indexStatusResult": {
+          "verdict": "PASS",
+          "coverageState": "Страница отправлена и проиндексирована",
+          "robotsTxtState": "ALLOWED",
+          "indexingState": "INDEXING_ALLOWED",
+          "lastCrawlTime": "2026-11-08T00:48:28Z",
+          "pageFetchState": "SUCCESSFUL",
+          "googleCanonical": "https://maskarad-teatr.ru/dlya-biznesa",
+          "userCanonical": "https://maskarad-teatr.ru/dlya-biznesa",
+          "sitemap": [
+            "https://maskarad-teatr.ru/sitemap.xml"
+          ],
+          "referringUrls": [
+            "https://maskarad-teatr.ru/"
+          ],
+          "crawledAs": "MOBILE"
+        },
+        "mobileUsabilityResult": {
+          "verdict": "VERDICT_UNSPECIFIED"
+        },
+        "richResultsResult": {
+          "verdict": "PASS",
+          "detectedItems": [
+            {
+              "richResultType": "Строки навигации",
+              "items": [
+                {
+                  "name": "Без названия"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "url": "https://maskarad-teatr.ru/spektakli/alisa-v-strane-chudes",
+      "inspectionResult": {
+        "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=sc-domain:maskarad-teatr.ru&id=P7UmIwvYLYASmzCUguBzIA&utm_medium=link&utm_source=api",
+        "indexStatusResult": {
+          "verdict": "PASS",
+          "coverageState": "Страница отправлена и проиндексирована",
+          "robotsTxtState": "ALLOWED",
+          "indexingState": "INDEXING_ALLOWED",
+          "lastCrawlTime": "2026-11-25T10:23:29Z",
+          "pageFetchState": "SUCCESSFUL",
+          "googleCanonical": "https://maskarad-teatr.ru/spektakli/alisa-v-strane-chudes",
+          "userCanonical": "https://maskarad-teatr.ru/spektakli/alisa-v-strane-chudes",
+          "sitemap": [
+            "https://maskarad-teatr.ru/sitemap.xml"
+          ],
+          "referringUrls": [
+            "https://www.maskarad-teatr.ru/spektakli/alisa-v-strane-chudes"
+          ],
+          "crawledAs": "MOBILE"
+        },
+        "mobileUsabilityResult": {
+          "verdict": "VERDICT_UNSPECIFIED"
+        },
+        "richResultsResult": {
+          "verdict": "PASS",
+          "detectedItems": [
+            {
+              "richResultType": "Строки навигации",
+              "items": [
+                {
+                  "name": "Без названия"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "url": "https://maskarad-teatr.ru/spektakli/piraty-karibskogo-morya",
+      "inspectionResult": {
+        "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=sc-domain:maskarad-teatr.ru&id=G3MhxMPEI-MfOmZAbWP3ug&utm_medium=link&utm_source=api",
+        "indexStatusResult": {
+          "verdict": "PASS",
+          "coverageState": "Страница отправлена и проиндексирована",
+          "robotsTxtState": "ALLOWED",
+          "indexingState": "INDEXING_ALLOWED",
+          "lastCrawlTime": "2026-11-26T03:48:34Z",
+          "pageFetchState": "SUCCESSFUL",
+          "googleCanonical": "https://maskarad-teatr.ru/spektakli/piraty-karibskogo-morya",
+          "userCanonical": "https://maskarad-teatr.ru/spektakli/piraty-karibskogo-morya",
+          "sitemap": [
+            "https://maskarad-teatr.ru/sitemap.xml"
+          ],
+          "referringUrls": [
+            "https://www.maskarad-teatr.ru/spektakli/piraty-karibskogo-morya"
+          ],
+          "crawledAs": "MOBILE"
+        },
+        "mobileUsabilityResult": {
+          "verdict": "VERDICT_UNSPECIFIED"
+        },
+        "richResultsResult": {
+          "verdict": "PASS",
+          "detectedItems": [
+            {
+              "richResultType": "Строки навигации",
+              "items": [
+                {
+                  "name": "Без названия"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "url": "https://maskarad-teatr.ru/spektakli/peppi-dlinnyy-chulok",
+      "inspectionResult": {
+        "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=sc-domain:maskarad-teatr.ru&id=-OPNuTQxtrLwj1S-8MjwHQ&utm_medium=link&utm_source=api",
+        "indexStatusResult": {
+          "verdict": "PASS",
+          "coverageState": "Страница отправлена и проиндексирована",
+          "robotsTxtState": "ALLOWED",
+          "indexingState": "INDEXING_ALLOWED",
+          "lastCrawlTime": "2026-11-25T23:27:24Z",
+          "pageFetchState": "SUCCESSFUL",
+          "googleCanonical": "https://maskarad-teatr.ru/spektakli/peppi-dlinnyy-chulok",
+          "userCanonical": "https://maskarad-teatr.ru/spektakli/peppi-dlinnyy-chulok",
+          "sitemap": [
+            "https://maskarad-teatr.ru/sitemap.xml"
+          ],
+          "referringUrls": [
+            "https://www.maskarad-teatr.ru/spektakli/peppi-dlinnyy-chulok"
+          ],
+          "crawledAs": "MOBILE"
+        },
+        "mobileUsabilityResult": {
+          "verdict": "VERDICT_UNSPECIFIED"
+        },
+        "richResultsResult": {
+          "verdict": "PASS",
+          "detectedItems": [
+            {
+              "richResultType": "Строки навигации",
+              "items": [
+                {
+                  "name": "Без названия"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "url": "https://maskarad-teatr.ru/spektakli/belosnezhka-i-sem-gnomov",
+      "inspectionResult": {
+        "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=sc-domain:maskarad-teatr.ru&id=O6CrCznjd7-_zaHRT9D5aQ&utm_medium=link&utm_source=api",
+        "indexStatusResult": {
+          "verdict": "PASS",
+          "coverageState": "Страница отправлена и проиндексирована",
+          "robotsTxtState": "ALLOWED",
+          "indexingState": "INDEXING_ALLOWED",
+          "lastCrawlTime": "2026-11-04T21:45:50Z",
+          "pageFetchState": "SUCCESSFUL",
+          "googleCanonical": "https://maskarad-teatr.ru/spektakli/belosnezhka-i-sem-gnomov",
+          "userCanonical": "https://maskarad-teatr.ru/spektakli/belosnezhka-i-sem-gnomov",
+          "referringUrls": [
+            "https://www.maskarad-teatr.ru/spektakli/belosnezhka-i-sem-gnomov"
+          ],
+          "crawledAs": "MOBILE"
+        },
+        "mobileUsabilityResult": {
+          "verdict": "VERDICT_UNSPECIFIED"
+        },
+        "richResultsResult": {
+          "verdict": "PASS",
+          "detectedItems": [
+            {
+              "richResultType": "Строки навигации",
+              "items": [
+                {
+                  "name": "Без названия"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "url": "https://maskarad-teatr.ru/spektakli/mary-poppins",
+      "inspectionResult": {
+        "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=sc-domain:maskarad-teatr.ru&id=huoaByk0muIgmbY0kq3QMQ&utm_medium=link&utm_source=api",
+        "indexStatusResult": {
+          "verdict": "PASS",
+          "coverageState": "Страница отправлена и проиндексирована",
+          "robotsTxtState": "ALLOWED",
+          "indexingState": "INDEXING_ALLOWED",
+          "lastCrawlTime": "2026-10-20T06:48:20Z",
+          "pageFetchState": "SUCCESSFUL",
+          "googleCanonical": "https://maskarad-teatr.ru/spektakli/mary-poppins",
+          "userCanonical": "https://maskarad-teatr.ru/spektakli/mary-poppins",
+          "referringUrls": [
+            "http://maskarad-teatr.ru/detskii-prazdnik/mary-poppins.html"
+          ],
+          "crawledAs": "MOBILE"
+        },
+        "mobileUsabilityResult": {
+          "verdict": "VERDICT_UNSPECIFIED"
+        },
+        "richResultsResult": {
+          "verdict": "PASS",
+          "detectedItems": [
+            {
+              "richResultType": "Строки навигации",
+              "items": [
+                {
+                  "name": "Без названия"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "url": "https://maskarad-teatr.ru/spektakli/priklyucheniya-sindbada-morehoda",
+      "inspectionResult": {
+        "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=sc-domain:maskarad-teatr.ru&id=ZB6hfEUSdfsQAup3Bie9qA&utm_medium=link&utm_source=api",
+        "indexStatusResult": {
+          "verdict": "PASS",
+          "coverageState": "Страница отправлена и проиндексирована",
+          "robotsTxtState": "ALLOWED",
+          "indexingState": "INDEXING_ALLOWED",
+          "lastCrawlTime": "2026-11-26T01:57:24Z",
+          "pageFetchState": "SUCCESSFUL",
+          "googleCanonical": "https://maskarad-teatr.ru/spektakli/priklyucheniya-sindbada-morehoda",
+          "userCanonical": "https://maskarad-teatr.ru/spektakli/priklyucheniya-sindbada-morehoda",
+          "referringUrls": [
+            "https://www.maskarad-teatr.ru/spektakli/priklyucheniya-sindbada-morehoda"
+          ],
+          "crawledAs": "MOBILE"
+        },
+        "mobileUsabilityResult": {
+          "verdict": "VERDICT_UNSPECIFIED"
+        },
+        "richResultsResult": {
+          "verdict": "PASS",
+          "detectedItems": [
+            {
+              "richResultType": "Строки навигации",
+              "items": [
+                {
+                  "name": "Без названия"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "url": "https://maskarad-teatr.ru/spektakli/malysh-i-karlson",
+      "inspectionResult": {
+        "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=sc-domain:maskarad-teatr.ru&id=RCTLXebSXT-azhpGjNgGpA&utm_medium=link&utm_source=api",
+        "indexStatusResult": {
+          "verdict": "PASS",
+          "coverageState": "Страница отправлена и проиндексирована",
+          "robotsTxtState": "ALLOWED",
+          "indexingState": "INDEXING_ALLOWED",
+          "lastCrawlTime": "2026-11-06T12:03:03Z",
+          "pageFetchState": "SUCCESSFUL",
+          "googleCanonical": "https://maskarad-teatr.ru/spektakli/malysh-i-karlson",
+          "userCanonical": "https://maskarad-teatr.ru/spektakli/malysh-i-karlson",
+          "referringUrls": [
+            "https://www.maskarad-teatr.ru/spektakli/malysh-i-karlson"
+          ],
+          "crawledAs": "MOBILE"
+        },
+        "mobileUsabilityResult": {
+          "verdict": "VERDICT_UNSPECIFIED"
+        },
+        "richResultsResult": {
+          "verdict": "PASS",
+          "detectedItems": [
+            {
+              "richResultType": "Строки навигации",
+              "items": [
+                {
+                  "name": "Без названия"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "url": "https://maskarad-teatr.ru/spektakli/bremenskie-muzykanty",
+      "inspectionResult": {
+        "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=sc-domain:maskarad-teatr.ru&id=CPr_xU-Yjr-gkrPlc4MtYw&utm_medium=link&utm_source=api",
+        "indexStatusResult": {
+          "verdict": "PASS",
+          "coverageState": "Страница отправлена и проиндексирована",
+          "robotsTxtState": "ALLOWED",
+          "indexingState": "INDEXING_ALLOWED",
+          "lastCrawlTime": "2026-11-08T09:33:20Z",
+          "pageFetchState": "SUCCESSFUL",
+          "googleCanonical": "https://maskarad-teatr.ru/spektakli/bremenskie-muzykanty",
+          "userCanonical": "https://maskarad-teatr.ru/spektakli/bremenskie-muzykanty",
+          "crawledAs": "MOBILE"
+        },
+        "mobileUsabilityResult": {
+          "verdict": "VERDICT_UNSPECIFIED"
+        },
+        "richResultsResult": {
+          "verdict": "PASS",
+          "detectedItems": [
+            {
+              "richResultType": "Строки навигации",
+              "items": [
+                {
+                  "name": "Без названия"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "url": "https://maskarad-teatr.ru/spektakli/novogodnyaya-belosnezhka",
+      "inspectionResult": {
+        "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=sc-domain:maskarad-teatr.ru&id=ivYv3Kxqttxx1W1s02Q3Mg&utm_medium=link&utm_source=api",
+        "indexStatusResult": {
+          "verdict": "PASS",
+          "coverageState": "Страница отправлена и проиндексирована",
+          "robotsTxtState": "ALLOWED",
+          "indexingState": "INDEXING_ALLOWED",
+          "lastCrawlTime": "2026-11-17T21:04:33Z",
+          "pageFetchState": "SUCCESSFUL",
+          "googleCanonical": "https://maskarad-teatr.ru/spektakli/novogodnyaya-belosnezhka",
+          "userCanonical": "https://maskarad-teatr.ru/spektakli/novogodnyaya-belosnezhka",
+          "referringUrls": [
+            "https://www.maskarad-teatr.ru/spektakli/novogodnyaya-belosnezhka"
+          ],
+          "crawledAs": "MOBILE"
+        },
+        "mobileUsabilityResult": {
+          "verdict": "VERDICT_UNSPECIFIED"
+        },
+        "richResultsResult": {
+          "verdict": "PASS",
+          "detectedItems": [
+            {
+              "richResultType": "Строки навигации",
+              "items": [
+                {
+                  "name": "Без названия"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "url": "https://maskarad-teatr.ru/spektakli/novogodnie-spektakli",
+      "inspectionResult": {
+        "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=sc-domain:maskarad-teatr.ru&id=fJGcd0GVAKrSO2dr3UT5Bg&utm_medium=link&utm_source=api",
+        "indexStatusResult": {
+          "verdict": "PASS",
+          "coverageState": "Страница отправлена и проиндексирована",
+          "robotsTxtState": "ALLOWED",
+          "indexingState": "INDEXING_ALLOWED",
+          "lastCrawlTime": "2026-11-15T10:40:17Z",
+          "pageFetchState": "SUCCESSFUL",
+          "googleCanonical": "https://maskarad-teatr.ru/spektakli/novogodnie-spektakli",
+          "userCanonical": "https://maskarad-teatr.ru/spektakli/novogodnie-spektakli",
+          "referringUrls": [
+            "https://maskarad-teatr.ru/uslugi/shou-mylnyh-puzyrey"
+          ],
+          "crawledAs": "MOBILE"
+        },
+        "mobileUsabilityResult": {
+          "verdict": "VERDICT_UNSPECIFIED"
+        },
+        "richResultsResult": {
+          "verdict": "PASS",
+          "detectedItems": [
+            {
+              "richResultType": "Строки навигации",
+              "items": [
+                {
+                  "name": "Без названия"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "url": "https://maskarad-teatr.ru/prazdniki/novogodniy-detskiy-prazdnik",
+      "inspectionResult": {
+        "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=sc-domain:maskarad-teatr.ru&id=sxA9C0r8LYPKKG69lXfQmw&utm_medium=link&utm_source=api",
+        "indexStatusResult": {
+          "verdict": "PASS",
+          "coverageState": "Страница отправлена и проиндексирована",
+          "robotsTxtState": "ALLOWED",
+          "indexingState": "INDEXING_ALLOWED",
+          "lastCrawlTime": "2026-11-27T19:34:39Z",
+          "pageFetchState": "SUCCESSFUL",
+          "googleCanonical": "https://maskarad-teatr.ru/prazdniki/novogodniy-detskiy-prazdnik",
+          "userCanonical": "https://maskarad-teatr.ru/prazdniki/novogodniy-detskiy-prazdnik",
+          "referringUrls": [
+            "https://maskarad-teatr.ru/dlya-biznesa"
+          ],
+          "crawledAs": "MOBILE"
+        },
+        "mobileUsabilityResult": {
+          "verdict": "VERDICT_UNSPECIFIED"
+        },
+        "richResultsResult": {
+          "verdict": "PASS",
+          "detectedItems": [
+            {
+              "richResultType": "Строки навигации",
+              "items": [
+                {
+                  "name": "Без названия"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "url": "https://maskarad-teatr.ru/prazdniki/detskiy-den-rozhdeniya",
+      "inspectionResult": {
+        "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=sc-domain:maskarad-teatr.ru&id=s2SFKjAk-pt3BS0ggNLa1Q&utm_medium=link&utm_source=api",
+        "indexStatusResult": {
+          "verdict": "PASS",
+          "coverageState": "Страница отправлена и проиндексирована",
+          "robotsTxtState": "ALLOWED",
+          "indexingState": "INDEXING_ALLOWED",
+          "lastCrawlTime": "2026-11-15T18:09:42Z",
+          "pageFetchState": "SUCCESSFUL",
+          "googleCanonical": "https://maskarad-teatr.ru/prazdniki/detskiy-den-rozhdeniya",
+          "userCanonical": "https://maskarad-teatr.ru/prazdniki/detskiy-den-rozhdeniya",
+          "referringUrls": [
+            "https://www.maskarad-teatr.ru/prazdniki/detskiy-den-rozhdeniya"
+          ],
+          "crawledAs": "MOBILE"
+        },
+        "mobileUsabilityResult": {
+          "verdict": "VERDICT_UNSPECIFIED"
+        },
+        "richResultsResult": {
+          "verdict": "PASS",
+          "detectedItems": [
+            {
+              "richResultType": "Строки навигации",
+              "items": [
+                {
+                  "name": "Без названия"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "url": "https://maskarad-teatr.ru/uslugi/akvagrim",
+      "inspectionResult": {
+        "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=sc-domain:maskarad-teatr.ru&id=c6GgVafJIqWWbk6LCTiEZQ&utm_medium=link&utm_source=api",
+        "indexStatusResult": {
+          "verdict": "PASS",
+          "coverageState": "Страница отправлена и проиндексирована",
+          "robotsTxtState": "ALLOWED",
+          "indexingState": "INDEXING_ALLOWED",
+          "lastCrawlTime": "2026-11-04T20:30:29Z",
+          "pageFetchState": "SUCCESSFUL",
+          "googleCanonical": "https://maskarad-teatr.ru/uslugi/akvagrim",
+          "userCanonical": "https://maskarad-teatr.ru/uslugi/akvagrim",
+          "referringUrls": [
+            "https://www.maskarad-teatr.ru/uslugi/akvagrim"
+          ],
+          "crawledAs": "MOBILE"
+        },
+        "mobileUsabilityResult": {
+          "verdict": "VERDICT_UNSPECIFIED"
+        },
+        "richResultsResult": {
+          "verdict": "PASS",
+          "detectedItems": [
+            {
+              "richResultType": "Строки навигации",
+              "items": [
+                {
+                  "name": "Без названия"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "url": "https://maskarad-teatr.ru/uslugi/shou-mylnyh-puzyrey",
+      "inspectionResult": {
+        "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=sc-domain:maskarad-teatr.ru&id=8pCEToAcW5ZzBQR2sFwDCA&utm_medium=link&utm_source=api",
+        "indexStatusResult": {
+          "verdict": "PASS",
+          "coverageState": "Страница отправлена и проиндексирована",
+          "robotsTxtState": "ALLOWED",
+          "indexingState": "INDEXING_ALLOWED",
+          "lastCrawlTime": "2026-11-19T01:06:02Z",
+          "pageFetchState": "SUCCESSFUL",
+          "googleCanonical": "https://maskarad-teatr.ru/uslugi/shou-mylnyh-puzyrey",
+          "userCanonical": "https://maskarad-teatr.ru/uslugi/shou-mylnyh-puzyrey",
+          "referringUrls": [
+            "https://maskarad-teatr.ru/"
+          ],
+          "crawledAs": "MOBILE"
+        },
+        "mobileUsabilityResult": {
+          "verdict": "VERDICT_UNSPECIFIED"
+        },
+        "richResultsResult": {
+          "verdict": "PASS",
+          "detectedItems": [
+            {
+              "richResultType": "Строки навигации",
+              "items": [
+                {
+                  "name": "Без названия"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "url": "https://maskarad-teatr.ru/uslugi/master-klassy",
+      "inspectionResult": {
+        "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=sc-domain:maskarad-teatr.ru&id=9TLnWTEqZjeis2iyVQHP7Q&utm_medium=link&utm_source=api",
+        "indexStatusResult": {
+          "verdict": "PASS",
+          "coverageState": "Страница отправлена и проиндексирована",
+          "robotsTxtState": "ALLOWED",
+          "indexingState": "INDEXING_ALLOWED",
+          "lastCrawlTime": "2026-11-17T17:04:26Z",
+          "pageFetchState": "SUCCESSFUL",
+          "googleCanonical": "https://maskarad-teatr.ru/uslugi/master-klassy",
+          "userCanonical": "https://maskarad-teatr.ru/uslugi/master-klassy",
+          "referringUrls": [
+            "https://www.maskarad-teatr.ru/uslugi/master-klassy"
+          ],
+          "crawledAs": "MOBILE"
+        },
+        "mobileUsabilityResult": {
+          "verdict": "VERDICT_UNSPECIFIED"
+        },
+        "richResultsResult": {
+          "verdict": "PASS",
+          "detectedItems": [
+            {
+              "richResultType": "Строки навигации",
+              "items": [
+                {
+                  "name": "Без названия"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "url": "https://maskarad-teatr.ru/uslugi/cirkovye-fokusy",
+      "inspectionResult": {
+        "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=sc-domain:maskarad-teatr.ru&id=zVjjwCihSNc49lXSRYCChg&utm_medium=link&utm_source=api",
+        "indexStatusResult": {
+          "verdict": "PASS",
+          "coverageState": "Страница отправлена и проиндексирована",
+          "robotsTxtState": "ALLOWED",
+          "indexingState": "INDEXING_ALLOWED",
+          "lastCrawlTime": "2026-10-09T14:58:17Z",
+          "pageFetchState": "SUCCESSFUL",
+          "googleCanonical": "https://maskarad-teatr.ru/uslugi/cirkovye-fokusy",
+          "userCanonical": "https://maskarad-teatr.ru/uslugi/cirkovye-fokusy",
+          "sitemap": [
+            "https://maskarad-teatr.ru/sitemap.xml"
+          ],
+          "referringUrls": [
+            "https://maskarad-teatr.ru/stati/animatory-na-dom-kak-vybrat-programmu"
+          ],
+          "crawledAs": "MOBILE"
+        },
+        "mobileUsabilityResult": {
+          "verdict": "VERDICT_UNSPECIFIED"
+        },
+        "richResultsResult": {
+          "verdict": "PASS",
+          "detectedItems": [
+            {
+              "richResultType": "Строки навигации",
+              "items": [
+                {
+                  "name": "Без названия"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "url": "https://maskarad-teatr.ru/uslugi/kukolnyy-spektakl",
+      "inspectionResult": {
+        "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=sc-domain:maskarad-teatr.ru&id=mKDwthC2WfFgVvVJmt4ojg&utm_medium=link&utm_source=api",
+        "indexStatusResult": {
+          "verdict": "PASS",
+          "coverageState": "Страница отправлена и проиндексирована",
+          "robotsTxtState": "ALLOWED",
+          "indexingState": "INDEXING_ALLOWED",
+          "lastCrawlTime": "2026-11-27T16:39:40Z",
+          "pageFetchState": "SUCCESSFUL",
+          "googleCanonical": "https://maskarad-teatr.ru/uslugi/kukolnyy-spektakl",
+          "userCanonical": "https://maskarad-teatr.ru/uslugi/kukolnyy-spektakl",
+          "referringUrls": [
+            "https://maskarad-teatr.ru/uslugi"
+          ],
+          "crawledAs": "MOBILE"
+        },
+        "mobileUsabilityResult": {
+          "verdict": "VERDICT_UNSPECIFIED"
+        },
+        "richResultsResult": {
+          "verdict": "PASS",
+          "detectedItems": [
+            {
+              "richResultType": "Строки навигации",
+              "items": [
+                {
+                  "name": "Без названия"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "url": "https://maskarad-teatr.ru/uslugi/oformlenie-sharami",
+      "inspectionResult": {
+        "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=sc-domain:maskarad-teatr.ru&id=twSIQAXekN-tuu3T7IkedA&utm_medium=link&utm_source=api",
+        "indexStatusResult": {
+          "verdict": "PASS",
+          "coverageState": "Страница отправлена и проиндексирована",
+          "robotsTxtState": "ALLOWED",
+          "indexingState": "INDEXING_ALLOWED",
+          "lastCrawlTime": "2026-11-17T07:17:43Z",
+          "pageFetchState": "SUCCESSFUL",
+          "googleCanonical": "https://maskarad-teatr.ru/uslugi/oformlenie-sharami",
+          "userCanonical": "https://maskarad-teatr.ru/uslugi/oformlenie-sharami",
+          "sitemap": [
+            "https://maskarad-teatr.ru/sitemap.xml"
+          ],
+          "referringUrls": [
+            "https://maskarad-teatr.ru/uslugi/shou-mylnyh-puzyrey",
+            "https://maskarad-teatr.ru/prazdniki/shkolnyy-prazdnik"
+          ],
+          "crawledAs": "MOBILE"
+        },
+        "mobileUsabilityResult": {
+          "verdict": "VERDICT_UNSPECIFIED"
+        },
+        "richResultsResult": {
+          "verdict": "PASS",
+          "detectedItems": [
+            {
+              "richResultType": "Строки навигации",
+              "items": [
+                {
+                  "name": "Без названия"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "url": "https://maskarad-teatr.ru/uslugi/foto-video",
+      "inspectionResult": {
+        "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=sc-domain:maskarad-teatr.ru&id=-hKD7G1942rCakMBPXkC0Q&utm_medium=link&utm_source=api",
+        "indexStatusResult": {
+          "verdict": "PASS",
+          "coverageState": "Страница отправлена и проиндексирована",
+          "robotsTxtState": "ALLOWED",
+          "indexingState": "INDEXING_ALLOWED",
+          "lastCrawlTime": "2026-10-14T17:11:33Z",
+          "pageFetchState": "SUCCESSFUL",
+          "googleCanonical": "https://maskarad-teatr.ru/uslugi/foto-video",
+          "userCanonical": "https://maskarad-teatr.ru/uslugi/foto-video",
+          "sitemap": [
+            "https://maskarad-teatr.ru/sitemap.xml"
+          ],
+          "referringUrls": [
+            "https://maskarad-teatr.ru/uslugi/spetsialnye-effekty"
+          ],
+          "crawledAs": "MOBILE"
+        },
+        "mobileUsabilityResult": {
+          "verdict": "VERDICT_UNSPECIFIED"
+        },
+        "richResultsResult": {
+          "verdict": "PASS",
+          "detectedItems": [
+            {
+              "richResultType": "Строки навигации",
+              "items": [
+                {
+                  "name": "Без названия"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "url": "https://maskarad-teatr.ru/uslugi/keytering",
+      "inspectionResult": {
+        "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=sc-domain:maskarad-teatr.ru&id=AgtA5G31dDBMHA2imDJ5ww&utm_medium=link&utm_source=api",
+        "indexStatusResult": {
+          "verdict": "PASS",
+          "coverageState": "Страница отправлена и проиндексирована",
+          "robotsTxtState": "ALLOWED",
+          "indexingState": "INDEXING_ALLOWED",
+          "lastCrawlTime": "2026-10-22T11:54:26Z",
+          "pageFetchState": "SUCCESSFUL",
+          "googleCanonical": "https://maskarad-teatr.ru/uslugi/keytering",
+          "userCanonical": "https://maskarad-teatr.ru/uslugi/keytering",
+          "sitemap": [
+            "https://maskarad-teatr.ru/sitemap.xml"
+          ],
+          "referringUrls": [
+            "https://maskarad-teatr.ru/stati/detskiy-prazdnik-v-restorane"
+          ],
+          "crawledAs": "MOBILE"
+        },
+        "mobileUsabilityResult": {
+          "verdict": "VERDICT_UNSPECIFIED"
+        },
+        "richResultsResult": {
+          "verdict": "PASS",
+          "detectedItems": [
+            {
+              "richResultType": "Строки навигации",
+              "items": [
+                {
+                  "name": "Без названия"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "url": "https://maskarad-teatr.ru/uslugi/spetsialnye-effekty",
+      "inspectionResult": {
+        "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=sc-domain:maskarad-teatr.ru&id=Jhhs9s0DMM5oe-IwZER31Q&utm_medium=link&utm_source=api",
+        "indexStatusResult": {
+          "verdict": "PASS",
+          "coverageState": "Страница отправлена и проиндексирована",
+          "robotsTxtState": "ALLOWED",
+          "indexingState": "INDEXING_ALLOWED",
+          "lastCrawlTime": "2026-11-27T10:49:40Z",
+          "pageFetchState": "SUCCESSFUL",
+          "googleCanonical": "https://maskarad-teatr.ru/uslugi/spetsialnye-effekty",
+          "userCanonical": "https://maskarad-teatr.ru/uslugi/spetsialnye-effekty",
+          "referringUrls": [
+            "https://maskarad-teatr.ru/detskie-uslugi/spetsialnye-effekty.html",
+            "https://maskarad-teatr.ru/uslugi"
+          ],
+          "crawledAs": "MOBILE"
+        },
+        "mobileUsabilityResult": {
+          "verdict": "VERDICT_UNSPECIFIED"
+        },
+        "richResultsResult": {
+          "verdict": "PASS",
+          "detectedItems": [
+            {
+              "richResultType": "Строки навигации",
+              "items": [
+                {
+                  "name": "Без названия"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "url": "https://maskarad-teatr.ru/uslugi/attraktsiony",
+      "inspectionResult": {
+        "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=sc-domain:maskarad-teatr.ru&id=3MZkOSp9YhI79Z0PnQl1Og&utm_medium=link&utm_source=api",
+        "indexStatusResult": {
+          "verdict": "PASS",
+          "coverageState": "Страница отправлена и проиндексирована",
+          "robotsTxtState": "ALLOWED",
+          "indexingState": "INDEXING_ALLOWED",
+          "lastCrawlTime": "2026-11-19T23:55:01Z",
+          "pageFetchState": "SUCCESSFUL",
+          "googleCanonical": "https://maskarad-teatr.ru/uslugi/attraktsiony",
+          "userCanonical": "https://maskarad-teatr.ru/uslugi/attraktsiony",
+          "sitemap": [
+            "https://maskarad-teatr.ru/sitemap.xml"
+          ],
+          "referringUrls": [
+            "https://www.maskarad-teatr.ru/uslugi/attraktsiony",
+            "https://maskarad-teatr.ru/uslugi"
+          ],
+          "crawledAs": "MOBILE"
+        },
+        "mobileUsabilityResult": {
+          "verdict": "VERDICT_UNSPECIFIED"
+        },
+        "richResultsResult": {
+          "verdict": "PASS",
+          "detectedItems": [
+            {
+              "richResultType": "Строки навигации",
+              "items": [
+                {
+                  "name": "Без названия"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "url": "https://maskarad-teatr.ru/prazdniki/detskiy-sad",
+      "inspectionResult": {
+        "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=sc-domain:maskarad-teatr.ru&id=GR70rXaMDFpKEtCqhz9FPg&utm_medium=link&utm_source=api",
+        "indexStatusResult": {
+          "verdict": "PASS",
+          "coverageState": "Страница отправлена и проиндексирована",
+          "robotsTxtState": "ALLOWED",
+          "indexingState": "INDEXING_ALLOWED",
+          "lastCrawlTime": "2026-11-21T14:40:36Z",
+          "pageFetchState": "SUCCESSFUL",
+          "googleCanonical": "https://maskarad-teatr.ru/prazdniki/detskiy-sad",
+          "userCanonical": "https://maskarad-teatr.ru/prazdniki/detskiy-sad",
+          "crawledAs": "MOBILE"
+        },
+        "mobileUsabilityResult": {
+          "verdict": "VERDICT_UNSPECIFIED"
+        },
+        "richResultsResult": {
+          "verdict": "PASS",
+          "detectedItems": [
+            {
+              "richResultType": "Строки навигации",
+              "items": [
+                {
+                  "name": "Без названия"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "url": "https://maskarad-teatr.ru/prazdniki/shkolnyy-prazdnik",
+      "inspectionResult": {
+        "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=sc-domain:maskarad-teatr.ru&id=vozaWb2UZJKewlTrHVM7_w&utm_medium=link&utm_source=api",
+        "indexStatusResult": {
+          "verdict": "PASS",
+          "coverageState": "Страница отправлена и проиндексирована",
+          "robotsTxtState": "ALLOWED",
+          "indexingState": "INDEXING_ALLOWED",
+          "lastCrawlTime": "2026-11-27T02:42:09Z",
+          "pageFetchState": "SUCCESSFUL",
+          "googleCanonical": "https://maskarad-teatr.ru/prazdniki/shkolnyy-prazdnik",
+          "userCanonical": "https://maskarad-teatr.ru/prazdniki/shkolnyy-prazdnik",
+          "referringUrls": [
+            "https://maskarad-teatr.ru/"
+          ],
+          "crawledAs": "MOBILE"
+        },
+        "mobileUsabilityResult": {
+          "verdict": "VERDICT_UNSPECIFIED"
+        },
+        "richResultsResult": {
+          "verdict": "PASS",
+          "detectedItems": [
+            {
+              "richResultType": "Строки навигации",
+              "items": [
+                {
+                  "name": "Без названия"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "url": "https://maskarad-teatr.ru/prazdniki/vypusknoy",
+      "inspectionResult": {
+        "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=sc-domain:maskarad-teatr.ru&id=FuD9mP7CSgSkw1-2EuvLcg&utm_medium=link&utm_source=api",
+        "indexStatusResult": {
+          "verdict": "PASS",
+          "coverageState": "Страница отправлена и проиндексирована",
+          "robotsTxtState": "ALLOWED",
+          "indexingState": "INDEXING_ALLOWED",
+          "lastCrawlTime": "2026-11-16T07:54:46Z",
+          "pageFetchState": "SUCCESSFUL",
+          "googleCanonical": "https://maskarad-teatr.ru/prazdniki/vypusknoy",
+          "userCanonical": "https://maskarad-teatr.ru/prazdniki/vypusknoy",
+          "referringUrls": [
+            "https://www.maskarad-teatr.ru/prazdniki/vypusknoy"
+          ],
+          "crawledAs": "MOBILE"
+        },
+        "mobileUsabilityResult": {
+          "verdict": "VERDICT_UNSPECIFIED"
+        },
+        "richResultsResult": {
+          "verdict": "PASS",
+          "detectedItems": [
+            {
+              "richResultType": "Строки навигации",
+              "items": [
+                {
+                  "name": "Без названия"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "url": "https://maskarad-teatr.ru/prazdniki/vypusknoy-v-detskom-sadu",
+      "inspectionResult": {
+        "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=sc-domain:maskarad-teatr.ru&id=jvbNrgZ1lan5SJtlZVx88A&utm_medium=link&utm_source=api",
+        "indexStatusResult": {
+          "verdict": "PASS",
+          "coverageState": "Страница отправлена и проиндексирована",
+          "robotsTxtState": "ALLOWED",
+          "indexingState": "INDEXING_ALLOWED",
+          "lastCrawlTime": "2026-10-14T13:30:19Z",
+          "pageFetchState": "SUCCESSFUL",
+          "googleCanonical": "https://maskarad-teatr.ru/prazdniki/vypusknoy-v-detskom-sadu",
+          "userCanonical": "https://maskarad-teatr.ru/prazdniki/vypusknoy-v-detskom-sadu",
+          "referringUrls": [
+            "https://maskarad-teatr.ru/sitemap.xml"
+          ],
+          "crawledAs": "MOBILE"
+        },
+        "mobileUsabilityResult": {
+          "verdict": "VERDICT_UNSPECIFIED"
+        },
+        "richResultsResult": {
+          "verdict": "PASS",
+          "detectedItems": [
+            {
+              "richResultType": "Строки навигации",
+              "items": [
+                {
+                  "name": "Без названия"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "url": "https://maskarad-teatr.ru/prazdniki/vypusknoy-v-nachalnoy-shkole",
+      "inspectionResult": {
+        "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=sc-domain:maskarad-teatr.ru&id=9huFXH6JhzONUqxGqbvtzg&utm_medium=link&utm_source=api",
+        "indexStatusResult": {
+          "verdict": "PASS",
+          "coverageState": "Страница отправлена и проиндексирована",
+          "robotsTxtState": "ALLOWED",
+          "indexingState": "INDEXING_ALLOWED",
+          "lastCrawlTime": "2026-10-27T17:53:39Z",
+          "pageFetchState": "SUCCESSFUL",
+          "googleCanonical": "https://maskarad-teatr.ru/prazdniki/vypusknoy-v-nachalnoy-shkole",
+          "userCanonical": "https://maskarad-teatr.ru/prazdniki/vypusknoy-v-nachalnoy-shkole",
+          "referringUrls": [
+            "https://maskarad-teatr.ru/sitemap.xml"
+          ],
+          "crawledAs": "MOBILE"
+        },
+        "mobileUsabilityResult": {
+          "verdict": "VERDICT_UNSPECIFIED"
+        },
+        "richResultsResult": {
+          "verdict": "PASS",
+          "detectedItems": [
+            {
+              "richResultType": "Строки навигации",
+              "items": [
+                {
+                  "name": "Без названия"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "url": "https://maskarad-teatr.ru/prazdniki/vypusknoy-v-11-klasse",
+      "inspectionResult": {
+        "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=sc-domain:maskarad-teatr.ru&id=Rc8SlY5jzfLnBbIIPERa_g&utm_medium=link&utm_source=api",
+        "indexStatusResult": {
+          "verdict": "PASS",
+          "coverageState": "Страница отправлена и проиндексирована",
+          "robotsTxtState": "ALLOWED",
+          "indexingState": "INDEXING_ALLOWED",
+          "lastCrawlTime": "2026-11-25T23:19:53Z",
+          "pageFetchState": "SUCCESSFUL",
+          "googleCanonical": "https://maskarad-teatr.ru/prazdniki/vypusknoy-v-11-klasse",
+          "userCanonical": "https://maskarad-teatr.ru/prazdniki/vypusknoy-v-11-klasse",
+          "sitemap": [
+            "https://maskarad-teatr.ru/sitemap.xml"
+          ],
+          "referringUrls": [
+            "https://maskarad-teatr.ru/sitemap.xml"
+          ],
+          "crawledAs": "MOBILE"
+        },
+        "mobileUsabilityResult": {
+          "verdict": "VERDICT_UNSPECIFIED"
+        },
+        "richResultsResult": {
+          "verdict": "PASS",
+          "detectedItems": [
+            {
+              "richResultType": "Строки навигации",
+              "items": [
+                {
+                  "name": "Без названия"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "url": "https://maskarad-teatr.ru/spektakli/vinni-puh",
+      "inspectionResult": {
+        "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=sc-domain:maskarad-teatr.ru&id=cOzkqyfaaTiZcdbzBNdqQw&utm_medium=link&utm_source=api",
+        "indexStatusResult": {
+          "verdict": "PASS",
+          "coverageState": "Страница отправлена и проиндексирована",
+          "robotsTxtState": "ALLOWED",
+          "indexingState": "INDEXING_ALLOWED",
+          "lastCrawlTime": "2026-11-25T06:55:16Z",
+          "pageFetchState": "SUCCESSFUL",
+          "googleCanonical": "https://maskarad-teatr.ru/spektakli/vinni-puh",
+          "userCanonical": "https://maskarad-teatr.ru/spektakli/vinni-puh",
+          "sitemap": [
+            "https://maskarad-teatr.ru/sitemap.xml"
+          ],
+          "referringUrls": [
+            "https://www.maskarad-teatr.ru/spektakli/vinni-puh"
+          ],
+          "crawledAs": "MOBILE"
+        },
+        "mobileUsabilityResult": {
+          "verdict": "VERDICT_UNSPECIFIED"
+        },
+        "richResultsResult": {
+          "verdict": "PASS",
+          "detectedItems": [
+            {
+              "richResultType": "Строки навигации",
+              "items": [
+                {
+                  "name": "Без названия"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "url": "https://maskarad-teatr.ru/spektakli/madagaskar",
+      "inspectionResult": {
+        "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=sc-domain:maskarad-teatr.ru&id=TF9gj2xVtaArcPghmZRiYg&utm_medium=link&utm_source=api",
+        "indexStatusResult": {
+          "verdict": "PASS",
+          "coverageState": "Страница отправлена и проиндексирована",
+          "robotsTxtState": "ALLOWED",
+          "indexingState": "INDEXING_ALLOWED",
+          "lastCrawlTime": "2026-11-25T17:35:55Z",
+          "pageFetchState": "SUCCESSFUL",
+          "googleCanonical": "https://maskarad-teatr.ru/spektakli/madagaskar",
+          "userCanonical": "https://maskarad-teatr.ru/spektakli/madagaskar",
+          "referringUrls": [
+            "https://www.maskarad-teatr.ru/spektakli/madagaskar"
+          ],
+          "crawledAs": "MOBILE"
+        },
+        "mobileUsabilityResult": {
+          "verdict": "VERDICT_UNSPECIFIED"
+        },
+        "richResultsResult": {
+          "verdict": "PASS",
+          "detectedItems": [
+            {
+              "richResultType": "Строки навигации",
+              "items": [
+                {
+                  "name": "Без названия"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "url": "https://maskarad-teatr.ru/spektakli/holodnoe-serdtse",
+      "inspectionResult": {
+        "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=sc-domain:maskarad-teatr.ru&id=pKYw118whXLveVjeh13KMQ&utm_medium=link&utm_source=api",
+        "indexStatusResult": {
+          "verdict": "PASS",
+          "coverageState": "Страница отправлена и проиндексирована",
+          "robotsTxtState": "ALLOWED",
+          "indexingState": "INDEXING_ALLOWED",
+          "lastCrawlTime": "2026-11-28T16:42:03Z",
+          "pageFetchState": "SUCCESSFUL",
+          "googleCanonical": "https://maskarad-teatr.ru/spektakli/holodnoe-serdtse",
+          "userCanonical": "https://maskarad-teatr.ru/spektakli/holodnoe-serdtse",
+          "referringUrls": [
+            "https://www.maskarad-teatr.ru/spektakli/holodnoe-serdtse"
+          ],
+          "crawledAs": "MOBILE"
+        },
+        "mobileUsabilityResult": {
+          "verdict": "VERDICT_UNSPECIFIED"
+        },
+        "richResultsResult": {
+          "verdict": "PASS",
+          "detectedItems": [
+            {
+              "richResultType": "Строки навигации",
+              "items": [
+                {
+                  "name": "Без названия"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "url": "https://maskarad-teatr.ru/podboroki/scenarii-detskih-prazdnikov",
+      "inspectionResult": {
+        "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=sc-domain:maskarad-teatr.ru&id=ok6odKyQdBNi70UBbrVc9Q&utm_medium=link&utm_source=api",
+        "indexStatusResult": {
+          "verdict": "PASS",
+          "coverageState": "Страница отправлена и проиндексирована",
+          "robotsTxtState": "ALLOWED",
+          "indexingState": "INDEXING_ALLOWED",
+          "lastCrawlTime": "2026-10-09T16:02:15Z",
+          "pageFetchState": "SUCCESSFUL",
+          "googleCanonical": "https://maskarad-teatr.ru/podboroki/scenarii-detskih-prazdnikov",
+          "userCanonical": "https://maskarad-teatr.ru/podboroki/scenarii-detskih-prazdnikov",
+          "sitemap": [
+            "https://maskarad-teatr.ru/sitemap.xml"
+          ],
+          "referringUrls": [
+            "https://maskarad-teatr.ru/stati/prazdnik-po-skazkam-pushkina-dlya-detey"
+          ],
+          "crawledAs": "MOBILE"
+        },
+        "mobileUsabilityResult": {
+          "verdict": "VERDICT_UNSPECIFIED"
+        },
+        "richResultsResult": {
+          "verdict": "PASS",
+          "detectedItems": [
+            {
+              "richResultType": "Строки навигации",
+              "items": [
+                {
+                  "name": "Без названия"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "url": "https://maskarad-teatr.ru/prazdniki/maslenitsa",
+      "inspectionResult": {
+        "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=sc-domain:maskarad-teatr.ru&id=Jr6-EoAYefWwTUGzlQE34A&utm_medium=link&utm_source=api",
+        "indexStatusResult": {
+          "verdict": "PASS",
+          "coverageState": "Страница отправлена и проиндексирована",
+          "robotsTxtState": "ALLOWED",
+          "indexingState": "INDEXING_ALLOWED",
+          "lastCrawlTime": "2026-10-13T09:32:32Z",
+          "pageFetchState": "SUCCESSFUL",
+          "googleCanonical": "https://maskarad-teatr.ru/prazdniki/maslenitsa",
+          "userCanonical": "https://maskarad-teatr.ru/prazdniki/maslenitsa",
+          "referringUrls": [
+            "https://www.maskarad-teatr.ru/prazdniki/maslenitsa"
+          ],
+          "crawledAs": "MOBILE"
+        },
+        "mobileUsabilityResult": {
+          "verdict": "VERDICT_UNSPECIFIED"
+        },
+        "richResultsResult": {
+          "verdict": "PASS",
+          "detectedItems": [
+            {
+              "richResultType": "Строки навигации",
+              "items": [
+                {
+                  "name": "Без названия"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "url": "https://maskarad-teatr.ru/spektakli/alladin-i-zhasmin",
+      "inspectionResult": {
+        "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=sc-domain:maskarad-teatr.ru&id=9v6ORqhBuLhH45TWmdia0Q&utm_medium=link&utm_source=api",
+        "indexStatusResult": {
+          "verdict": "PASS",
+          "coverageState": "Страница отправлена и проиндексирована",
+          "robotsTxtState": "ALLOWED",
+          "indexingState": "INDEXING_ALLOWED",
+          "lastCrawlTime": "2026-11-23T20:11:23Z",
+          "pageFetchState": "SUCCESSFUL",
+          "googleCanonical": "https://maskarad-teatr.ru/spektakli/alladin-i-zhasmin",
+          "userCanonical": "https://maskarad-teatr.ru/spektakli/alladin-i-zhasmin",
+          "sitemap": [
+            "https://maskarad-teatr.ru/sitemap.xml"
+          ],
+          "referringUrls": [
+            "https://www.maskarad-teatr.ru/spektakli/alladin-i-zhasmin"
+          ],
+          "crawledAs": "MOBILE"
+        },
+        "mobileUsabilityResult": {
+          "verdict": "VERDICT_UNSPECIFIED"
+        },
+        "richResultsResult": {
+          "verdict": "PASS",
+          "detectedItems": [
+            {
+              "richResultType": "Строки навигации",
+              "items": [
+                {
+                  "name": "Без названия"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "url": "https://maskarad-teatr.ru/spektakli/neznaika-v-tsvetochnom-gorode",
+      "inspectionResult": {
+        "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=sc-domain:maskarad-teatr.ru&id=_AsD5NbRdNwahAsqj4XeJg&utm_medium=link&utm_source=api",
+        "indexStatusResult": {
+          "verdict": "PASS",
+          "coverageState": "Страница отправлена и проиндексирована",
+          "robotsTxtState": "ALLOWED",
+          "indexingState": "INDEXING_ALLOWED",
+          "lastCrawlTime": "2026-11-23T22:14:01Z",
+          "pageFetchState": "SUCCESSFUL",
+          "googleCanonical": "https://maskarad-teatr.ru/spektakli/neznaika-v-tsvetochnom-gorode",
+          "userCanonical": "https://maskarad-teatr.ru/spektakli/neznaika-v-tsvetochnom-gorode",
+          "referringUrls": [
+            "https://www.maskarad-teatr.ru/spektakli/neznaika-v-tsvetochnom-gorode"
+          ],
+          "crawledAs": "MOBILE"
+        },
+        "mobileUsabilityResult": {
+          "verdict": "VERDICT_UNSPECIFIED"
+        },
+        "richResultsResult": {
+          "verdict": "PASS",
+          "detectedItems": [
+            {
+              "richResultType": "Строки навигации",
+              "items": [
+                {
+                  "name": "Без названия"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "url": "https://maskarad-teatr.ru/spektakli/piter-pen",
+      "inspectionResult": {
+        "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=sc-domain:maskarad-teatr.ru&id=X3T1fb_HwSpqh1EY4Q47aA&utm_medium=link&utm_source=api",
+        "indexStatusResult": {
+          "verdict": "PASS",
+          "coverageState": "Страница отправлена и проиндексирована",
+          "robotsTxtState": "ALLOWED",
+          "indexingState": "INDEXING_ALLOWED",
+          "lastCrawlTime": "2026-11-03T10:39:10Z",
+          "pageFetchState": "SUCCESSFUL",
+          "googleCanonical": "https://maskarad-teatr.ru/spektakli/piter-pen",
+          "userCanonical": "https://maskarad-teatr.ru/spektakli/piter-pen",
+          "referringUrls": [
+            "https://www.maskarad-teatr.ru/spektakli/piter-pen"
+          ],
+          "crawledAs": "MOBILE"
+        },
+        "mobileUsabilityResult": {
+          "verdict": "VERDICT_UNSPECIFIED"
+        },
+        "richResultsResult": {
+          "verdict": "PASS",
+          "detectedItems": [
+            {
+              "richResultType": "Строки навигации",
+              "items": [
+                {
+                  "name": "Без названия"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "url": "https://maskarad-teatr.ru/spektakli/zolotoy-klyuchik",
+      "inspectionResult": {
+        "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=sc-domain:maskarad-teatr.ru&id=l74_dZEpvJtywV5o8uiI6g&utm_medium=link&utm_source=api",
+        "indexStatusResult": {
+          "verdict": "PASS",
+          "coverageState": "Страница отправлена и проиндексирована",
+          "robotsTxtState": "ALLOWED",
+          "indexingState": "INDEXING_ALLOWED",
+          "lastCrawlTime": "2026-10-13T03:42:32Z",
+          "pageFetchState": "SUCCESSFUL",
+          "googleCanonical": "https://maskarad-teatr.ru/spektakli/zolotoy-klyuchik",
+          "userCanonical": "https://maskarad-teatr.ru/spektakli/zolotoy-klyuchik",
+          "referringUrls": [
+            "https://www.maskarad-teatr.ru/spektakli/zolotoy-klyuchik"
+          ],
+          "crawledAs": "MOBILE"
+        },
+        "mobileUsabilityResult": {
+          "verdict": "VERDICT_UNSPECIFIED"
+        },
+        "richResultsResult": {
+          "verdict": "PASS",
+          "detectedItems": [
+            {
+              "richResultType": "Строки навигации",
+              "items": [
+                {
+                  "name": "Без названия"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "url": "https://maskarad-teatr.ru/spektakli/kot-leopold",
+      "inspectionResult": {
+        "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=sc-domain:maskarad-teatr.ru&id=LJx_UpKIXZxBQ1j4qQgneQ&utm_medium=link&utm_source=api",
+        "indexStatusResult": {
+          "verdict": "PASS",
+          "coverageState": "Страница отправлена и проиндексирована",
+          "robotsTxtState": "ALLOWED",
+          "indexingState": "INDEXING_ALLOWED",
+          "lastCrawlTime": "2026-11-17T20:44:04Z",
+          "pageFetchState": "SUCCESSFUL",
+          "googleCanonical": "https://maskarad-teatr.ru/spektakli/kot-leopold",
+          "userCanonical": "https://maskarad-teatr.ru/spektakli/kot-leopold",
+          "referringUrls": [
+            "https://www.maskarad-teatr.ru/spektakli/kot-leopold"
+          ],
+          "crawledAs": "MOBILE"
+        },
+        "mobileUsabilityResult": {
+          "verdict": "VERDICT_UNSPECIFIED"
+        },
+        "richResultsResult": {
+          "verdict": "PASS",
+          "detectedItems": [
+            {
+              "richResultType": "Строки навигации",
+              "items": [
+                {
+                  "name": "Без названия"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "url": "https://maskarad-teatr.ru/spektakli/tri-mushketera",
+      "inspectionResult": {
+        "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=sc-domain:maskarad-teatr.ru&id=0dpCXSj04KvLD9PhLe4XYQ&utm_medium=link&utm_source=api",
+        "indexStatusResult": {
+          "verdict": "PASS",
+          "coverageState": "Страница отправлена и проиндексирована",
+          "robotsTxtState": "ALLOWED",
+          "indexingState": "INDEXING_ALLOWED",
+          "lastCrawlTime": "2026-11-27T14:59:41Z",
+          "pageFetchState": "SUCCESSFUL",
+          "googleCanonical": "https://maskarad-teatr.ru/spektakli/tri-mushketera",
+          "userCanonical": "https://maskarad-teatr.ru/spektakli/tri-mushketera",
+          "referringUrls": [
+            "https://www.maskarad-teatr.ru/spektakli/tri-mushketera"
+          ],
+          "crawledAs": "MOBILE"
+        },
+        "mobileUsabilityResult": {
+          "verdict": "VERDICT_UNSPECIFIED"
+        },
+        "richResultsResult": {
+          "verdict": "PASS",
+          "detectedItems": [
+            {
+              "richResultType": "Строки навигации",
+              "items": [
+                {
+                  "name": "Без названия"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "url": "https://maskarad-teatr.ru/spektakli/istoriya-igrushek",
+      "inspectionResult": {
+        "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=sc-domain:maskarad-teatr.ru&id=sIAThiO0VXKtlLmAp6Mf3Q&utm_medium=link&utm_source=api",
+        "indexStatusResult": {
+          "verdict": "PASS",
+          "coverageState": "Страница отправлена и проиндексирована",
+          "robotsTxtState": "ALLOWED",
+          "indexingState": "INDEXING_ALLOWED",
+          "lastCrawlTime": "2026-11-24T23:00:53Z",
+          "pageFetchState": "SUCCESSFUL",
+          "googleCanonical": "https://maskarad-teatr.ru/spektakli/istoriya-igrushek",
+          "userCanonical": "https://maskarad-teatr.ru/spektakli/istoriya-igrushek",
+          "sitemap": [
+            "https://maskarad-teatr.ru/sitemap.xml"
+          ],
+          "referringUrls": [
+            "https://www.maskarad-teatr.ru/spektakli/istoriya-igrushek"
+          ],
+          "crawledAs": "MOBILE"
+        },
+        "mobileUsabilityResult": {
+          "verdict": "VERDICT_UNSPECIFIED"
+        },
+        "richResultsResult": {
+          "verdict": "PASS",
+          "detectedItems": [
+            {
+              "richResultType": "Строки навигации",
+              "items": [
+                {
+                  "name": "Без названия"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "url": "https://maskarad-teatr.ru/spektakli/lednikovyy-period",
+      "inspectionResult": {
+        "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=sc-domain:maskarad-teatr.ru&id=7Tgt5CA4cOT-g9MWdTJ8uA&utm_medium=link&utm_source=api",
+        "indexStatusResult": {
+          "verdict": "NEUTRAL",
+          "coverageState": "Обнаружена, не проиндексирована",
+          "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+          "indexingState": "INDEXING_STATE_UNSPECIFIED",
+          "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+          "sitemap": [
+            "https://maskarad-teatr.ru/sitemap.xml"
+          ],
+          "crawledAs": "CRAWLING_USER_AGENT_UNSPECIFIED"
+        },
+        "mobileUsabilityResult": {
+          "verdict": "VERDICT_UNSPECIFIED"
+        }
+      }
+    },
+    {
+      "url": "https://maskarad-teatr.ru/spektakli/simpsony",
+      "inspectionResult": {
+        "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=sc-domain:maskarad-teatr.ru&id=PoWkMQUWnHmr53XqbbKlWg&utm_medium=link&utm_source=api",
+        "indexStatusResult": {
+          "verdict": "PASS",
+          "coverageState": "Страница отправлена и проиндексирована",
+          "robotsTxtState": "ALLOWED",
+          "indexingState": "INDEXING_ALLOWED",
+          "lastCrawlTime": "2026-11-07T02:03:25Z",
+          "pageFetchState": "SUCCESSFUL",
+          "googleCanonical": "https://maskarad-teatr.ru/spektakli/simpsony",
+          "userCanonical": "https://maskarad-teatr.ru/spektakli/simpsony",
+          "referringUrls": [
+            "https://www.maskarad-teatr.ru/spektakli/simpsony"
+          ],
+          "crawledAs": "MOBILE"
+        },
+        "mobileUsabilityResult": {
+          "verdict": "VERDICT_UNSPECIFIED"
+        },
+        "richResultsResult": {
+          "verdict": "PASS",
+          "detectedItems": [
+            {
+              "richResultType": "Строки навигации",
+              "items": [
+                {
+                  "name": "Без названия"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "url": "https://maskarad-teatr.ru/spektakli/skazochnyy-balaganchik",
+      "inspectionResult": {
+        "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=sc-domain:maskarad-teatr.ru&id=hkh9rZ15ZIooCCgn5o7yzw&utm_medium=link&utm_source=api",
+        "indexStatusResult": {
+          "verdict": "PASS",
+          "coverageState": "Страница отправлена и проиндексирована",
+          "robotsTxtState": "ALLOWED",
+          "indexingState": "INDEXING_ALLOWED",
+          "lastCrawlTime": "2026-10-14T07:12:35Z",
+          "pageFetchState": "SUCCESSFUL",
+          "googleCanonical": "https://maskarad-teatr.ru/spektakli/skazochnyy-balaganchik",
+          "userCanonical": "https://maskarad-teatr.ru/spektakli/skazochnyy-balaganchik",
+          "referringUrls": [
+            "https://www.maskarad-teatr.ru/spektakli/skazochnyy-balaganchik"
+          ],
+          "crawledAs": "MOBILE"
+        },
+        "mobileUsabilityResult": {
+          "verdict": "VERDICT_UNSPECIFIED"
+        },
+        "richResultsResult": {
+          "verdict": "PASS",
+          "detectedItems": [
+            {
+              "richResultType": "Строки навигации",
+              "items": [
+                {
+                  "name": "Без названия"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "url": "https://maskarad-teatr.ru/spektakli/ivan-da-marya",
+      "inspectionResult": {
+        "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=sc-domain:maskarad-teatr.ru&id=GkTnPd0XhVD4dNsDRSkpAg&utm_medium=link&utm_source=api",
+        "indexStatusResult": {
+          "verdict": "PASS",
+          "coverageState": "Страница отправлена и проиндексирована",
+          "robotsTxtState": "ALLOWED",
+          "indexingState": "INDEXING_ALLOWED",
+          "lastCrawlTime": "2026-11-03T19:17:44Z",
+          "pageFetchState": "SUCCESSFUL",
+          "googleCanonical": "https://maskarad-teatr.ru/spektakli/ivan-da-marya",
+          "userCanonical": "https://maskarad-teatr.ru/spektakli/ivan-da-marya",
+          "referringUrls": [
+            "https://www.maskarad-teatr.ru/spektakli/ivan-da-marya"
+          ],
+          "crawledAs": "MOBILE"
+        },
+        "mobileUsabilityResult": {
+          "verdict": "VERDICT_UNSPECIFIED"
+        },
+        "richResultsResult": {
+          "verdict": "PASS",
+          "detectedItems": [
+            {
+              "richResultType": "Строки навигации",
+              "items": [
+                {
+                  "name": "Без названия"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "url": "https://maskarad-teatr.ru/spektakli/volshebnaya-feya",
+      "inspectionResult": {
+        "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=sc-domain:maskarad-teatr.ru&id=zpMefZwCWMFZ4P-Uaztrew&utm_medium=link&utm_source=api",
+        "indexStatusResult": {
+          "verdict": "PASS",
+          "coverageState": "Страница отправлена и проиндексирована",
+          "robotsTxtState": "ALLOWED",
+          "indexingState": "INDEXING_ALLOWED",
+          "lastCrawlTime": "2026-10-10T00:56:09Z",
+          "pageFetchState": "SUCCESSFUL",
+          "googleCanonical": "https://maskarad-teatr.ru/spektakli/volshebnaya-feya",
+          "userCanonical": "https://maskarad-teatr.ru/spektakli/volshebnaya-feya",
+          "sitemap": [
+            "https://maskarad-teatr.ru/sitemap.xml"
+          ],
+          "referringUrls": [
+            "https://www.maskarad-teatr.ru/spektakli/volshebnaya-feya"
+          ],
+          "crawledAs": "MOBILE"
+        },
+        "mobileUsabilityResult": {
+          "verdict": "VERDICT_UNSPECIFIED"
+        },
+        "richResultsResult": {
+          "verdict": "PASS",
+          "detectedItems": [
+            {
+              "richResultType": "Строки навигации",
+              "items": [
+                {
+                  "name": "Без названия"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "url": "https://maskarad-teatr.ru/spektakli/novogodnyy-ekspress",
+      "inspectionResult": {
+        "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=sc-domain:maskarad-teatr.ru&id=3tnV9j06r-I0nqYHv5GrJw&utm_medium=link&utm_source=api",
+        "indexStatusResult": {
+          "verdict": "PASS",
+          "coverageState": "Страница отправлена и проиндексирована",
+          "robotsTxtState": "ALLOWED",
+          "indexingState": "INDEXING_ALLOWED",
+          "lastCrawlTime": "2026-10-24T01:26:27Z",
+          "pageFetchState": "SUCCESSFUL",
+          "googleCanonical": "https://maskarad-teatr.ru/spektakli/novogodnyy-ekspress",
+          "userCanonical": "https://maskarad-teatr.ru/spektakli/novogodnyy-ekspress",
+          "referringUrls": [
+            "https://www.maskarad-teatr.ru/spektakli/novogodnyy-ekspress"
+          ],
+          "crawledAs": "MOBILE"
+        },
+        "mobileUsabilityResult": {
+          "verdict": "VERDICT_UNSPECIFIED"
+        },
+        "richResultsResult": {
+          "verdict": "PASS",
+          "detectedItems": [
+            {
+              "richResultType": "Строки навигации",
+              "items": [
+                {
+                  "name": "Без названия"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "url": "https://maskarad-teatr.ru/spektakli/novyy-god-na-snezhnoy-planete",
+      "inspectionResult": {
+        "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=sc-domain:maskarad-teatr.ru&id=zE4VVul7IulPDdNpzkoABg&utm_medium=link&utm_source=api",
+        "indexStatusResult": {
+          "verdict": "PASS",
+          "coverageState": "Страница отправлена и проиндексирована",
+          "robotsTxtState": "ALLOWED",
+          "indexingState": "INDEXING_ALLOWED",
+          "lastCrawlTime": "2026-10-14T01:22:32Z",
+          "pageFetchState": "SUCCESSFUL",
+          "googleCanonical": "https://maskarad-teatr.ru/spektakli/novyy-god-na-snezhnoy-planete",
+          "userCanonical": "https://maskarad-teatr.ru/spektakli/novyy-god-na-snezhnoy-planete",
+          "sitemap": [
+            "https://maskarad-teatr.ru/sitemap.xml"
+          ],
+          "referringUrls": [
+            "https://www.maskarad-teatr.ru/spektakli/novyy-god-na-snezhnoy-planete"
+          ],
+          "crawledAs": "MOBILE"
+        },
+        "mobileUsabilityResult": {
+          "verdict": "VERDICT_UNSPECIFIED"
+        },
+        "richResultsResult": {
+          "verdict": "PASS",
+          "detectedItems": [
+            {
+              "richResultType": "Строки навигации",
+              "items": [
+                {
+                  "name": "Без названия"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "url": "https://maskarad-teatr.ru/spektakli/avatar",
+      "inspectionResult": {
+        "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=sc-domain:maskarad-teatr.ru&id=zi18RoUKg0xEMmxLOM0IHQ&utm_medium=link&utm_source=api",
+        "indexStatusResult": {
+          "verdict": "PASS",
+          "coverageState": "Страница отправлена и проиндексирована",
+          "robotsTxtState": "ALLOWED",
+          "indexingState": "INDEXING_ALLOWED",
+          "lastCrawlTime": "2026-10-17T03:54:55Z",
+          "pageFetchState": "SUCCESSFUL",
+          "googleCanonical": "https://maskarad-teatr.ru/spektakli/avatar",
+          "userCanonical": "https://maskarad-teatr.ru/spektakli/avatar",
+          "referringUrls": [
+            "https://www.maskarad-teatr.ru/spektakli/avatar"
+          ],
+          "crawledAs": "MOBILE"
+        },
+        "mobileUsabilityResult": {
+          "verdict": "VERDICT_UNSPECIFIED"
+        },
+        "richResultsResult": {
+          "verdict": "PASS",
+          "detectedItems": [
+            {
+              "richResultType": "Строки навигации",
+              "items": [
+                {
+                  "name": "Без названия"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "url": "https://maskarad-teatr.ru/prazdniki/vypusknoy-v-stile-fashion",
+      "inspectionResult": {
+        "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=sc-domain:maskarad-teatr.ru&id=M9umJF92GFXhYY_lAYqEpw&utm_medium=link&utm_source=api",
+        "indexStatusResult": {
+          "verdict": "PASS",
+          "coverageState": "Страница отправлена и проиндексирована",
+          "robotsTxtState": "ALLOWED",
+          "indexingState": "INDEXING_ALLOWED",
+          "lastCrawlTime": "2026-10-14T13:37:22Z",
+          "pageFetchState": "SUCCESSFUL",
+          "googleCanonical": "https://maskarad-teatr.ru/prazdniki/vypusknoy-v-stile-fashion",
+          "userCanonical": "https://maskarad-teatr.ru/prazdniki/vypusknoy-v-stile-fashion",
+          "referringUrls": [
+            "https://maskarad-teatr.ru/sitemap.xml"
+          ],
+          "crawledAs": "MOBILE"
+        },
+        "mobileUsabilityResult": {
+          "verdict": "VERDICT_UNSPECIFIED"
+        },
+        "richResultsResult": {
+          "verdict": "PASS",
+          "detectedItems": [
+            {
+              "richResultType": "Строки навигации",
+              "items": [
+                {
+                  "name": "Без названия"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "url": "https://maskarad-teatr.ru/spektakli/pyatyy-element",
+      "inspectionResult": {
+        "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=sc-domain:maskarad-teatr.ru&id=B9Fz0tua6ry-MVsdoHWEPA&utm_medium=link&utm_source=api",
+        "indexStatusResult": {
+          "verdict": "PASS",
+          "coverageState": "Страница отправлена и проиндексирована",
+          "robotsTxtState": "ALLOWED",
+          "indexingState": "INDEXING_ALLOWED",
+          "lastCrawlTime": "2026-10-13T19:32:33Z",
+          "pageFetchState": "SUCCESSFUL",
+          "googleCanonical": "https://maskarad-teatr.ru/spektakli/pyatyy-element",
+          "userCanonical": "https://maskarad-teatr.ru/spektakli/pyatyy-element",
+          "sitemap": [
+            "https://maskarad-teatr.ru/sitemap.xml"
+          ],
+          "referringUrls": [
+            "https://www.maskarad-teatr.ru/spektakli/pyatyy-element"
+          ],
+          "crawledAs": "MOBILE"
+        },
+        "mobileUsabilityResult": {
+          "verdict": "VERDICT_UNSPECIFIED"
+        },
+        "richResultsResult": {
+          "verdict": "PASS",
+          "detectedItems": [
+            {
+              "richResultType": "Строки навигации",
+              "items": [
+                {
+                  "name": "Без названия"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "url": "https://maskarad-teatr.ru/spektakli/skazka-shreka",
+      "inspectionResult": {
+        "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=sc-domain:maskarad-teatr.ru&id=h0KOxDioIK3OjUKzMDL4SA&utm_medium=link&utm_source=api",
+        "indexStatusResult": {
+          "verdict": "PASS",
+          "coverageState": "Страница отправлена и проиндексирована",
+          "robotsTxtState": "ALLOWED",
+          "indexingState": "INDEXING_ALLOWED",
+          "lastCrawlTime": "2026-10-15T19:59:54Z",
+          "pageFetchState": "SUCCESSFUL",
+          "googleCanonical": "https://maskarad-teatr.ru/spektakli/skazka-shreka",
+          "userCanonical": "https://maskarad-teatr.ru/spektakli/skazka-shreka",
+          "sitemap": [
+            "https://maskarad-teatr.ru/sitemap.xml"
+          ],
+          "referringUrls": [
+            "https://www.maskarad-teatr.ru/spektakli/skazka-shreka"
+          ],
+          "crawledAs": "MOBILE"
+        },
+        "mobileUsabilityResult": {
+          "verdict": "VERDICT_UNSPECIFIED"
+        },
+        "richResultsResult": {
+          "verdict": "PASS",
+          "detectedItems": [
+            {
+              "richResultType": "Строки навигации",
+              "items": [
+                {
+                  "name": "Без названия"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "url": "https://maskarad-teatr.ru/spektakli/smurfiki",
+      "inspectionResult": {
+        "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=sc-domain:maskarad-teatr.ru&id=OTn8elERMOwSdWUBwmXM2Q&utm_medium=link&utm_source=api",
+        "indexStatusResult": {
+          "verdict": "PASS",
+          "coverageState": "Страница отправлена и проиндексирована",
+          "robotsTxtState": "ALLOWED",
+          "indexingState": "INDEXING_ALLOWED",
+          "lastCrawlTime": "2026-10-31T01:58:03Z",
+          "pageFetchState": "SUCCESSFUL",
+          "googleCanonical": "https://maskarad-teatr.ru/spektakli/smurfiki",
+          "userCanonical": "https://maskarad-teatr.ru/spektakli/smurfiki",
+          "referringUrls": [
+            "https://www.maskarad-teatr.ru/spektakli/smurfiki"
+          ],
+          "crawledAs": "MOBILE"
+        },
+        "mobileUsabilityResult": {
+          "verdict": "VERDICT_UNSPECIFIED"
+        },
+        "richResultsResult": {
+          "verdict": "PASS",
+          "detectedItems": [
+            {
+              "richResultType": "Строки навигации",
+              "items": [
+                {
+                  "name": "Без названия"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "url": "https://maskarad-teatr.ru/spektakli/supergeroi",
+      "inspectionResult": {
+        "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=sc-domain:maskarad-teatr.ru&id=E73RarH0oXzLQXU404AKLQ&utm_medium=link&utm_source=api",
+        "indexStatusResult": {
+          "verdict": "PASS",
+          "coverageState": "Страница отправлена и проиндексирована",
+          "robotsTxtState": "ALLOWED",
+          "indexingState": "INDEXING_ALLOWED",
+          "lastCrawlTime": "2026-11-03T12:16:20Z",
+          "pageFetchState": "SUCCESSFUL",
+          "googleCanonical": "https://maskarad-teatr.ru/spektakli/supergeroi",
+          "userCanonical": "https://maskarad-teatr.ru/spektakli/supergeroi",
+          "referringUrls": [
+            "https://www.maskarad-teatr.ru/spektakli/supergeroi"
+          ],
+          "crawledAs": "MOBILE"
+        },
+        "mobileUsabilityResult": {
+          "verdict": "VERDICT_UNSPECIFIED"
+        },
+        "richResultsResult": {
+          "verdict": "PASS",
+          "detectedItems": [
+            {
+              "richResultType": "Строки навигации",
+              "items": [
+                {
+                  "name": "Без названия"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "url": "https://maskarad-teatr.ru/spektakli/skazka-elfov",
+      "inspectionResult": {
+        "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=sc-domain:maskarad-teatr.ru&id=mIn-wCBvJQcxI_VpMjhudg&utm_medium=link&utm_source=api",
+        "indexStatusResult": {
+          "verdict": "PASS",
+          "coverageState": "Страница отправлена и проиндексирована",
+          "robotsTxtState": "ALLOWED",
+          "indexingState": "INDEXING_ALLOWED",
+          "lastCrawlTime": "2026-11-03T14:08:16Z",
+          "pageFetchState": "SUCCESSFUL",
+          "googleCanonical": "https://maskarad-teatr.ru/spektakli/skazka-elfov",
+          "userCanonical": "https://maskarad-teatr.ru/spektakli/skazka-elfov",
+          "referringUrls": [
+            "https://www.maskarad-teatr.ru/spektakli/skazka-elfov"
+          ],
+          "crawledAs": "MOBILE"
+        },
+        "mobileUsabilityResult": {
+          "verdict": "VERDICT_UNSPECIFIED"
+        },
+        "richResultsResult": {
+          "verdict": "PASS",
+          "detectedItems": [
+            {
+              "richResultType": "Строки навигации",
+              "items": [
+                {
+                  "name": "Без названия"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "url": "https://maskarad-teatr.ru/spektakli/shkola-volshebnic",
+      "inspectionResult": {
+        "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=sc-domain:maskarad-teatr.ru&id=utiO1T1r8mXbS_75voAg6Q&utm_medium=link&utm_source=api",
+        "indexStatusResult": {
+          "verdict": "PASS",
+          "coverageState": "Страница отправлена и проиндексирована",
+          "robotsTxtState": "ALLOWED",
+          "indexingState": "INDEXING_ALLOWED",
+          "lastCrawlTime": "2026-11-08T05:48:20Z",
+          "pageFetchState": "SUCCESSFUL",
+          "googleCanonical": "https://maskarad-teatr.ru/spektakli/shkola-volshebnic",
+          "userCanonical": "https://maskarad-teatr.ru/spektakli/shkola-volshebnic",
+          "sitemap": [
+            "https://maskarad-teatr.ru/sitemap.xml"
+          ],
+          "referringUrls": [
+            "https://www.maskarad-teatr.ru/spektakli/shkola-volshebnic"
+          ],
+          "crawledAs": "MOBILE"
+        },
+        "mobileUsabilityResult": {
+          "verdict": "VERDICT_UNSPECIFIED"
+        },
+        "richResultsResult": {
+          "verdict": "PASS",
+          "detectedItems": [
+            {
+              "richResultType": "Строки навигации",
+              "items": [
+                {
+                  "name": "Без названия"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "url": "https://maskarad-teatr.ru/uslugi/pozdravitelnaya-pesnya",
+      "inspectionResult": {
+        "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=sc-domain:maskarad-teatr.ru&id=gp0HZp5UY0uLbhlWWBMccg&utm_medium=link&utm_source=api",
+        "indexStatusResult": {
+          "verdict": "PASS",
+          "coverageState": "Страница отправлена и проиндексирована",
+          "robotsTxtState": "ALLOWED",
+          "indexingState": "INDEXING_ALLOWED",
+          "lastCrawlTime": "2026-11-15T20:33:47Z",
+          "pageFetchState": "SUCCESSFUL",
+          "googleCanonical": "https://maskarad-teatr.ru/uslugi/pozdravitelnaya-pesnya",
+          "userCanonical": "https://maskarad-teatr.ru/uslugi/pozdravitelnaya-pesnya",
+          "crawledAs": "MOBILE"
+        },
+        "mobileUsabilityResult": {
+          "verdict": "VERDICT_UNSPECIFIED"
+        },
+        "richResultsResult": {
+          "verdict": "PASS",
+          "detectedItems": [
+            {
+              "richResultType": "Строки навигации",
+              "items": [
+                {
+                  "name": "Без названия"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "url": "https://maskarad-teatr.ru/uslugi/detskiy-tort",
+      "inspectionResult": {
+        "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=sc-domain:maskarad-teatr.ru&id=m6D4dAW5TgLjLfeaXZIPhg&utm_medium=link&utm_source=api",
+        "indexStatusResult": {
+          "verdict": "PASS",
+          "coverageState": "Страница отправлена и проиндексирована",
+          "robotsTxtState": "ALLOWED",
+          "indexingState": "INDEXING_ALLOWED",
+          "lastCrawlTime": "2026-10-17T06:24:52Z",
+          "pageFetchState": "SUCCESSFUL",
+          "googleCanonical": "https://maskarad-teatr.ru/uslugi/detskiy-tort",
+          "userCanonical": "https://maskarad-teatr.ru/uslugi/detskiy-tort",
+          "referringUrls": [
+            "https://www.maskarad-teatr.ru/uslugi/detskiy-tort"
+          ],
+          "crawledAs": "MOBILE"
+        },
+        "mobileUsabilityResult": {
+          "verdict": "VERDICT_UNSPECIFIED"
+        },
+        "richResultsResult": {
+          "verdict": "PASS",
+          "detectedItems": [
+            {
+              "richResultType": "Строки навигации",
+              "items": [
+                {
+                  "name": "Без названия"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "url": "https://maskarad-teatr.ru/uslugi/shou-s-zhivotnymi",
+      "inspectionResult": {
+        "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=sc-domain:maskarad-teatr.ru&id=xi8YcU5c92SqPideHR8wrg&utm_medium=link&utm_source=api",
+        "indexStatusResult": {
+          "verdict": "PASS",
+          "coverageState": "Страница отправлена и проиндексирована",
+          "robotsTxtState": "ALLOWED",
+          "indexingState": "INDEXING_ALLOWED",
+          "lastCrawlTime": "2026-10-14T13:16:12Z",
+          "pageFetchState": "SUCCESSFUL",
+          "googleCanonical": "https://maskarad-teatr.ru/uslugi/shou-s-zhivotnymi",
+          "userCanonical": "https://maskarad-teatr.ru/uslugi/shou-s-zhivotnymi",
+          "referringUrls": [
+            "https://maskarad-teatr.ru/sitemap.xml"
+          ],
+          "crawledAs": "MOBILE"
+        },
+        "mobileUsabilityResult": {
+          "verdict": "VERDICT_UNSPECIFIED"
+        },
+        "richResultsResult": {
+          "verdict": "PASS",
+          "detectedItems": [
+            {
+              "richResultType": "Строки навигации",
+              "items": [
+                {
+                  "name": "Без названия"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "url": "https://maskarad-teatr.ru/prazdniki/detskiy-prazdnik-na-teplohode",
+      "inspectionResult": {
+        "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=sc-domain:maskarad-teatr.ru&id=TYVUJ3HPu5yslPI5GGTHuA&utm_medium=link&utm_source=api",
+        "indexStatusResult": {
+          "verdict": "PASS",
+          "coverageState": "Страница отправлена и проиндексирована",
+          "robotsTxtState": "ALLOWED",
+          "indexingState": "INDEXING_ALLOWED",
+          "lastCrawlTime": "2026-11-27T18:19:39Z",
+          "pageFetchState": "SUCCESSFUL",
+          "googleCanonical": "https://maskarad-teatr.ru/prazdniki/detskiy-prazdnik-na-teplohode",
+          "userCanonical": "https://maskarad-teatr.ru/prazdniki/detskiy-prazdnik-na-teplohode",
+          "sitemap": [
+            "https://maskarad-teatr.ru/sitemap.xml"
+          ],
+          "referringUrls": [
+            "https://maskarad-teatr.ru/sitemap.xml"
+          ],
+          "crawledAs": "MOBILE"
+        },
+        "mobileUsabilityResult": {
+          "verdict": "VERDICT_UNSPECIFIED"
+        },
+        "richResultsResult": {
+          "verdict": "PASS",
+          "detectedItems": [
+            {
+              "richResultType": "Строки навигации",
+              "items": [
+                {
+                  "name": "Без названия"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "url": "https://maskarad-teatr.ru/prazdniki/individualnyy-detskiy-prazdnik",
+      "inspectionResult": {
+        "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=sc-domain:maskarad-teatr.ru&id=NEvXFjK9SPcf6VnjLYUNSA&utm_medium=link&utm_source=api",
+        "indexStatusResult": {
+          "verdict": "PASS",
+          "coverageState": "Страница отправлена и проиндексирована",
+          "robotsTxtState": "ALLOWED",
+          "indexingState": "INDEXING_ALLOWED",
+          "lastCrawlTime": "2026-10-10T19:59:29Z",
+          "pageFetchState": "SUCCESSFUL",
+          "googleCanonical": "https://maskarad-teatr.ru/prazdniki/individualnyy-detskiy-prazdnik",
+          "userCanonical": "https://maskarad-teatr.ru/prazdniki/individualnyy-detskiy-prazdnik",
+          "referringUrls": [
+            "https://www.maskarad-teatr.ru/detskie-prazdniki/exlusive.html",
+            "https://www.maskarad-teatr.ru/prazdniki/individualnyy-detskiy-prazdnik"
+          ],
+          "crawledAs": "MOBILE"
+        },
+        "mobileUsabilityResult": {
+          "verdict": "VERDICT_UNSPECIFIED"
+        },
+        "richResultsResult": {
+          "verdict": "PASS",
+          "detectedItems": [
+            {
+              "richResultType": "Строки навигации",
+              "items": [
+                {
+                  "name": "Без названия"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "url": "https://maskarad-teatr.ru/prazdniki/obrazovatelnyy-detskiy-prazdnik",
+      "inspectionResult": {
+        "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=sc-domain:maskarad-teatr.ru&id=j5Jtw3udp1Oi8pjNoZbxFQ&utm_medium=link&utm_source=api",
+        "indexStatusResult": {
+          "verdict": "NEUTRAL",
+          "coverageState": "URL неизвестен Google",
+          "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+          "indexingState": "INDEXING_STATE_UNSPECIFIED",
+          "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+        },
+        "mobileUsabilityResult": {
+          "verdict": "VERDICT_UNSPECIFIED"
+        }
+      }
+    },
+    {
+      "url": "https://maskarad-teatr.ru/spektakli",
+      "inspectionResult": {
+        "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=sc-domain:maskarad-teatr.ru&id=dTNsGygxGRkJaKYA3Lp7sA&utm_medium=link&utm_source=api",
+        "indexStatusResult": {
+          "verdict": "PASS",
+          "coverageState": "Страница отправлена и проиндексирована",
+          "robotsTxtState": "ALLOWED",
+          "indexingState": "INDEXING_ALLOWED",
+          "lastCrawlTime": "2026-11-06T01:21:03Z",
+          "pageFetchState": "SUCCESSFUL",
+          "googleCanonical": "https://maskarad-teatr.ru/spektakli",
+          "userCanonical": "https://maskarad-teatr.ru/spektakli",
+          "referringUrls": [
+            "https://www.maskarad-teatr.ru/spektakli"
+          ],
+          "crawledAs": "MOBILE"
+        },
+        "mobileUsabilityResult": {
+          "verdict": "VERDICT_UNSPECIFIED"
+        },
+        "richResultsResult": {
+          "verdict": "PASS",
+          "detectedItems": [
+            {
+              "richResultType": "Строки навигации",
+              "items": [
+                {
+                  "name": "Без названия"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "url": "https://maskarad-teatr.ru/uslugi",
+      "inspectionResult": {
+        "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=sc-domain:maskarad-teatr.ru&id=S_0O3braHhQRdCQF8QVFUw&utm_medium=link&utm_source=api",
+        "indexStatusResult": {
+          "verdict": "PASS",
+          "coverageState": "Страница отправлена и проиндексирована",
+          "robotsTxtState": "ALLOWED",
+          "indexingState": "INDEXING_ALLOWED",
+          "lastCrawlTime": "2026-11-03T09:50:07Z",
+          "pageFetchState": "SUCCESSFUL",
+          "googleCanonical": "https://maskarad-teatr.ru/uslugi",
+          "userCanonical": "https://maskarad-teatr.ru/uslugi",
+          "referringUrls": [
+            "https://maskarad-teatr.ru/"
+          ],
+          "crawledAs": "MOBILE"
+        },
+        "mobileUsabilityResult": {
+          "verdict": "VERDICT_UNSPECIFIED"
+        },
+        "richResultsResult": {
+          "verdict": "PASS",
+          "detectedItems": [
+            {
+              "richResultType": "Строки навигации",
+              "items": [
+                {
+                  "name": "Без названия"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "url": "https://maskarad-teatr.ru/prazdniki",
+      "inspectionResult": {
+        "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=sc-domain:maskarad-teatr.ru&id=0zXocSfxFReARVT96ifLNw&utm_medium=link&utm_source=api",
+        "indexStatusResult": {
+          "verdict": "PASS",
+          "coverageState": "Страница отправлена и проиндексирована",
+          "robotsTxtState": "ALLOWED",
+          "indexingState": "INDEXING_ALLOWED",
+          "lastCrawlTime": "2026-11-25T22:22:13Z",
+          "pageFetchState": "SUCCESSFUL",
+          "googleCanonical": "https://maskarad-teatr.ru/prazdniki",
+          "userCanonical": "https://maskarad-teatr.ru/prazdniki",
+          "referringUrls": [
+            "https://maskarad-teatr.ru/"
+          ],
+          "crawledAs": "MOBILE"
+        },
+        "mobileUsabilityResult": {
+          "verdict": "VERDICT_UNSPECIFIED"
+        },
+        "richResultsResult": {
+          "verdict": "PASS",
+          "detectedItems": [
+            {
+              "richResultType": "Строки навигации",
+              "items": [
+                {
+                  "name": "Без названия"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "url": "https://maskarad-teatr.ru/tseny",
+      "inspectionResult": {
+        "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=sc-domain:maskarad-teatr.ru&id=5W7xpmU-U7_uflnh3qFzVw&utm_medium=link&utm_source=api",
+        "indexStatusResult": {
+          "verdict": "PASS",
+          "coverageState": "Страница отправлена и проиндексирована",
+          "robotsTxtState": "ALLOWED",
+          "indexingState": "INDEXING_ALLOWED",
+          "lastCrawlTime": "2026-11-15T21:54:45Z",
+          "pageFetchState": "SUCCESSFUL",
+          "googleCanonical": "https://maskarad-teatr.ru/tseny",
+          "userCanonical": "https://maskarad-teatr.ru/tseny",
+          "crawledAs": "MOBILE"
+        },
+        "mobileUsabilityResult": {
+          "verdict": "VERDICT_UNSPECIFIED"
+        },
+        "richResultsResult": {
+          "verdict": "PASS",
+          "detectedItems": [
+            {
+              "richResultType": "Строки навигации",
+              "items": [
+                {
+                  "name": "Без названия"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "url": "https://maskarad-teatr.ru/otzyvy-pressa",
+      "inspectionResult": {
+        "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=sc-domain:maskarad-teatr.ru&id=VrUCaj7F-zwpAXrgSA8mMg&utm_medium=link&utm_source=api",
+        "indexStatusResult": {
+          "verdict": "PASS",
+          "coverageState": "Страница отправлена и проиндексирована",
+          "robotsTxtState": "ALLOWED",
+          "indexingState": "INDEXING_ALLOWED",
+          "lastCrawlTime": "2026-11-17T02:16:48Z",
+          "pageFetchState": "SUCCESSFUL",
+          "googleCanonical": "https://maskarad-teatr.ru/otzyvy-pressa",
+          "userCanonical": "https://maskarad-teatr.ru/otzyvy-pressa",
+          "referringUrls": [
+            "https://www.maskarad-teatr.ru/otzyvy-pressa",
+            "https://www.maskarad-teatr.ru/maskarad/kniga-otzyvov.html"
+          ],
+          "crawledAs": "MOBILE"
+        },
+        "mobileUsabilityResult": {
+          "verdict": "VERDICT_UNSPECIFIED"
+        },
+        "richResultsResult": {
+          "verdict": "PASS",
+          "detectedItems": [
+            {
+              "richResultType": "Строки навигации",
+              "items": [
+                {
+                  "name": "Без названия"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "url": "https://maskarad-teatr.ru/foto-video",
+      "inspectionResult": {
+        "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=sc-domain:maskarad-teatr.ru&id=9I6YcfOr5QKSEbzqunh5aQ&utm_medium=link&utm_source=api",
+        "indexStatusResult": {
+          "verdict": "PASS",
+          "coverageState": "Страница отправлена и проиндексирована",
+          "robotsTxtState": "ALLOWED",
+          "indexingState": "INDEXING_ALLOWED",
+          "lastCrawlTime": "2026-11-15T20:20:15Z",
+          "pageFetchState": "SUCCESSFUL",
+          "googleCanonical": "https://maskarad-teatr.ru/foto-video",
+          "userCanonical": "https://maskarad-teatr.ru/foto-video",
+          "sitemap": [
+            "https://maskarad-teatr.ru/sitemap.xml"
+          ],
+          "referringUrls": [
+            "https://www.maskarad-teatr.ru/foto-video"
+          ],
+          "crawledAs": "MOBILE"
+        },
+        "mobileUsabilityResult": {
+          "verdict": "VERDICT_UNSPECIFIED"
+        },
+        "richResultsResult": {
+          "verdict": "PASS",
+          "detectedItems": [
+            {
+              "richResultType": "Строки навигации",
+              "items": [
+                {
+                  "name": "Без названия"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "url": "https://maskarad-teatr.ru/kontakty",
+      "inspectionResult": {
+        "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=sc-domain:maskarad-teatr.ru&id=1wyVs5QRFYbab3WsNwL_KA&utm_medium=link&utm_source=api",
+        "indexStatusResult": {
+          "verdict": "PASS",
+          "coverageState": "Страница отправлена и проиндексирована",
+          "robotsTxtState": "ALLOWED",
+          "indexingState": "INDEXING_ALLOWED",
+          "lastCrawlTime": "2026-11-22T08:21:55Z",
+          "pageFetchState": "SUCCESSFUL",
+          "googleCanonical": "https://maskarad-teatr.ru/kontakty",
+          "userCanonical": "https://maskarad-teatr.ru/kontakty",
+          "referringUrls": [
+            "https://www.maskarad-teatr.ru/kontakty"
+          ],
+          "crawledAs": "MOBILE"
+        },
+        "mobileUsabilityResult": {
+          "verdict": "VERDICT_UNSPECIFIED"
+        },
+        "richResultsResult": {
+          "verdict": "PASS",
+          "detectedItems": [
+            {
+              "richResultType": "Строки навигации",
+              "items": [
+                {
+                  "name": "Без названия"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "url": "https://maskarad-teatr.ru/o-teatre",
+      "inspectionResult": {
+        "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=sc-domain:maskarad-teatr.ru&id=1hwL58b8sdABLgkVHWBWLA&utm_medium=link&utm_source=api",
+        "indexStatusResult": {
+          "verdict": "PASS",
+          "coverageState": "Страница отправлена и проиндексирована",
+          "robotsTxtState": "ALLOWED",
+          "indexingState": "INDEXING_ALLOWED",
+          "lastCrawlTime": "2026-11-25T16:58:24Z",
+          "pageFetchState": "SUCCESSFUL",
+          "googleCanonical": "https://maskarad-teatr.ru/o-teatre",
+          "userCanonical": "https://maskarad-teatr.ru/o-teatre",
+          "referringUrls": [
+            "https://www.maskarad-teatr.ru/o-teatre"
+          ],
+          "crawledAs": "MOBILE"
+        },
+        "mobileUsabilityResult": {
+          "verdict": "VERDICT_UNSPECIFIED"
+        },
+        "richResultsResult": {
+          "verdict": "PASS",
+          "detectedItems": [
+            {
+              "richResultType": "Строки навигации",
+              "items": [
+                {
+                  "name": "Без названия"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "url": "https://maskarad-teatr.ru/stati",
+      "inspectionResult": {
+        "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=sc-domain:maskarad-teatr.ru&id=J7oezsPtJqUN7Xu4S_QmGQ&utm_medium=link&utm_source=api",
+        "indexStatusResult": {
+          "verdict": "PASS",
+          "coverageState": "Страница отправлена и проиндексирована",
+          "robotsTxtState": "ALLOWED",
+          "indexingState": "INDEXING_ALLOWED",
+          "lastCrawlTime": "2026-11-06T11:22:27Z",
+          "pageFetchState": "SUCCESSFUL",
+          "googleCanonical": "https://maskarad-teatr.ru/stati",
+          "userCanonical": "https://maskarad-teatr.ru/stati",
+          "sitemap": [
+            "https://maskarad-teatr.ru/sitemap.xml"
+          ],
+          "referringUrls": [
+            "https://www.maskarad-teatr.ru/stati",
+            "https://maskarad-teatr.ru/"
+          ],
+          "crawledAs": "MOBILE"
+        },
+        "mobileUsabilityResult": {
+          "verdict": "VERDICT_UNSPECIFIED"
+        },
+        "richResultsResult": {
+          "verdict": "PASS",
+          "detectedItems": [
+            {
+              "richResultType": "Строки навигации",
+              "items": [
+                {
+                  "name": "Без названия"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "url": "https://maskarad-teatr.ru/kejsy",
+      "inspectionResult": {
+        "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=sc-domain:maskarad-teatr.ru&id=tu0vh31Nx6bRzAZ12Ni17g&utm_medium=link&utm_source=api",
+        "indexStatusResult": {
+          "verdict": "PASS",
+          "coverageState": "Страница отправлена и проиндексирована",
+          "robotsTxtState": "ALLOWED",
+          "indexingState": "INDEXING_ALLOWED",
+          "lastCrawlTime": "2026-10-11T12:02:26Z",
+          "pageFetchState": "SUCCESSFUL",
+          "googleCanonical": "https://maskarad-teatr.ru/kejsy",
+          "userCanonical": "https://maskarad-teatr.ru/kejsy",
+          "referringUrls": [
+            "https://maskarad-teatr.ru/kejsy/piratskiy-den-rozhdeniya-7-let"
+          ],
+          "crawledAs": "MOBILE"
+        },
+        "mobileUsabilityResult": {
+          "verdict": "VERDICT_UNSPECIFIED"
+        },
+        "richResultsResult": {
+          "verdict": "PASS",
+          "detectedItems": [
+            {
+              "richResultType": "Строки навигации",
+              "items": [
+                {
+                  "name": "Без названия"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "url": "https://maskarad-teatr.ru/podboroki",
+      "inspectionResult": {
+        "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=sc-domain:maskarad-teatr.ru&id=mw_G3b3qm-L0y8WkzdU1tA&utm_medium=link&utm_source=api",
+        "indexStatusResult": {
+          "verdict": "PASS",
+          "coverageState": "Страница отправлена и проиндексирована",
+          "robotsTxtState": "ALLOWED",
+          "indexingState": "INDEXING_ALLOWED",
+          "lastCrawlTime": "2026-10-09T16:52:41Z",
+          "pageFetchState": "SUCCESSFUL",
+          "googleCanonical": "https://maskarad-teatr.ru/podboroki",
+          "userCanonical": "https://maskarad-teatr.ru/podboroki",
+          "referringUrls": [
+            "https://www.maskarad-teatr.ru/podboroki/prazdniki-dlya-detey-8-10-let"
+          ],
+          "crawledAs": "MOBILE"
+        },
+        "mobileUsabilityResult": {
+          "verdict": "VERDICT_UNSPECIFIED"
+        },
+        "richResultsResult": {
+          "verdict": "PASS",
+          "detectedItems": [
+            {
+              "richResultType": "Строки навигации",
+              "items": [
+                {
+                  "name": "Без названия"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "url": "https://maskarad-teatr.ru/podboroki/interaktivnye-spektakli-dlya-detey",
+      "inspectionResult": {
+        "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=sc-domain:maskarad-teatr.ru&id=7A7P6JDrcMdSI_KUbBTbqg&utm_medium=link&utm_source=api",
+        "indexStatusResult": {
+          "verdict": "PASS",
+          "coverageState": "Страница отправлена и проиндексирована",
+          "robotsTxtState": "ALLOWED",
+          "indexingState": "INDEXING_ALLOWED",
+          "lastCrawlTime": "2026-11-28T11:42:01Z",
+          "pageFetchState": "SUCCESSFUL",
+          "googleCanonical": "https://maskarad-teatr.ru/podboroki/interaktivnye-spektakli-dlya-detey",
+          "userCanonical": "https://maskarad-teatr.ru/podboroki/interaktivnye-spektakli-dlya-detey",
+          "sitemap": [
+            "https://maskarad-teatr.ru/sitemap.xml"
+          ],
+          "referringUrls": [
+            "https://maskarad-teatr.ru/detskii-prazdnik/vozrastnie-spektakli.html",
+            "https://www.maskarad-teatr.ru/podboroki/interaktivnye-spektakli-dlya-detey"
+          ],
+          "crawledAs": "MOBILE"
+        },
+        "mobileUsabilityResult": {
+          "verdict": "VERDICT_UNSPECIFIED"
+        },
+        "richResultsResult": {
+          "verdict": "PASS",
+          "detectedItems": [
+            {
+              "richResultType": "Строки навигации",
+              "items": [
+                {
+                  "name": "Без названия"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "url": "https://maskarad-teatr.ru/stati/igrovoy-scenariy-dlya-detskogo-prazdnika",
+      "inspectionResult": {
+        "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=sc-domain:maskarad-teatr.ru&id=G-RvfCLEPcwahyv33UhTzg&utm_medium=link&utm_source=api",
+        "indexStatusResult": {
+          "verdict": "PASS",
+          "coverageState": "Страница отправлена и проиндексирована",
+          "robotsTxtState": "ALLOWED",
+          "indexingState": "INDEXING_ALLOWED",
+          "lastCrawlTime": "2026-10-09T16:57:43Z",
+          "pageFetchState": "SUCCESSFUL",
+          "googleCanonical": "https://maskarad-teatr.ru/stati/igrovoy-scenariy-dlya-detskogo-prazdnika",
+          "userCanonical": "https://maskarad-teatr.ru/stati/igrovoy-scenariy-dlya-detskogo-prazdnika",
+          "referringUrls": [
+            "https://www.maskarad-teatr.ru/stati"
+          ],
+          "crawledAs": "MOBILE"
+        },
+        "mobileUsabilityResult": {
+          "verdict": "VERDICT_UNSPECIFIED"
+        },
+        "richResultsResult": {
+          "verdict": "PASS",
+          "detectedItems": [
+            {
+              "richResultType": "Строки навигации",
+              "items": [
+                {
+                  "name": "Без названия"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "url": "https://maskarad-teatr.ru/stati/prazdnik-po-skazkam-pushkina-dlya-detey",
+      "inspectionResult": {
+        "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=sc-domain:maskarad-teatr.ru&id=p1nKOZa_X-m0yv9lpJUr8w&utm_medium=link&utm_source=api",
+        "indexStatusResult": {
+          "verdict": "PASS",
+          "coverageState": "Страница отправлена и проиндексирована",
+          "robotsTxtState": "ALLOWED",
+          "indexingState": "INDEXING_ALLOWED",
+          "lastCrawlTime": "2026-11-03T18:02:44Z",
+          "pageFetchState": "SUCCESSFUL",
+          "googleCanonical": "https://maskarad-teatr.ru/stati/prazdnik-po-skazkam-pushkina-dlya-detey",
+          "userCanonical": "https://maskarad-teatr.ru/stati/prazdnik-po-skazkam-pushkina-dlya-detey",
+          "referringUrls": [
+            "https://www.maskarad-teatr.ru/stati"
+          ],
+          "crawledAs": "MOBILE"
+        },
+        "mobileUsabilityResult": {
+          "verdict": "VERDICT_UNSPECIFIED"
+        },
+        "richResultsResult": {
+          "verdict": "PASS",
+          "detectedItems": [
+            {
+              "richResultType": "Строки навигации",
+              "items": [
+                {
+                  "name": "Без названия"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "url": "https://maskarad-teatr.ru/stati/skazki-sheherezady-scenariy-dlya-detey",
+      "inspectionResult": {
+        "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=sc-domain:maskarad-teatr.ru&id=Ot84lpbnzZWRiVJhMCoKHw&utm_medium=link&utm_source=api",
+        "indexStatusResult": {
+          "verdict": "PASS",
+          "coverageState": "Страница отправлена и проиндексирована",
+          "robotsTxtState": "ALLOWED",
+          "indexingState": "INDEXING_ALLOWED",
+          "lastCrawlTime": "2026-11-03T14:09:04Z",
+          "pageFetchState": "SUCCESSFUL",
+          "googleCanonical": "https://maskarad-teatr.ru/stati/skazki-sheherezady-scenariy-dlya-detey",
+          "userCanonical": "https://maskarad-teatr.ru/stati/skazki-sheherezady-scenariy-dlya-detey",
+          "referringUrls": [
+            "https://www.maskarad-teatr.ru/stati"
+          ],
+          "crawledAs": "MOBILE"
+        },
+        "mobileUsabilityResult": {
+          "verdict": "VERDICT_UNSPECIFIED"
+        },
+        "richResultsResult": {
+          "verdict": "PASS",
+          "detectedItems": [
+            {
+              "richResultType": "Строки навигации",
+              "items": [
+                {
+                  "name": "Без названия"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "url": "https://maskarad-teatr.ru/stati/detskiy-prazdnik-na-hellouin",
+      "inspectionResult": {
+        "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=sc-domain:maskarad-teatr.ru&id=AuWja1H4Cb1P8YbVbJBh6g&utm_medium=link&utm_source=api",
+        "indexStatusResult": {
+          "verdict": "PASS",
+          "coverageState": "Страница отправлена и проиндексирована",
+          "robotsTxtState": "ALLOWED",
+          "indexingState": "INDEXING_ALLOWED",
+          "lastCrawlTime": "2026-10-09T15:31:57Z",
+          "pageFetchState": "SUCCESSFUL",
+          "googleCanonical": "https://maskarad-teatr.ru/stati/detskiy-prazdnik-na-hellouin",
+          "userCanonical": "https://maskarad-teatr.ru/stati/detskiy-prazdnik-na-hellouin",
+          "referringUrls": [
+            "https://www.maskarad-teatr.ru/stati"
+          ],
+          "crawledAs": "MOBILE"
+        },
+        "mobileUsabilityResult": {
+          "verdict": "VERDICT_UNSPECIFIED"
+        },
+        "richResultsResult": {
+          "verdict": "PASS",
+          "detectedItems": [
+            {
+              "richResultType": "Строки навигации",
+              "items": [
+                {
+                  "name": "Без названия"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "url": "https://maskarad-teatr.ru/stati/prazdnik-oseni-dlya-detey",
+      "inspectionResult": {
+        "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=sc-domain:maskarad-teatr.ru&id=qcA0iuojShQl-Qx2QNFM7g&utm_medium=link&utm_source=api",
+        "indexStatusResult": {
+          "verdict": "PASS",
+          "coverageState": "Страница отправлена и проиндексирована",
+          "robotsTxtState": "ALLOWED",
+          "indexingState": "INDEXING_ALLOWED",
+          "lastCrawlTime": "2026-11-17T21:21:37Z",
+          "pageFetchState": "SUCCESSFUL",
+          "googleCanonical": "https://maskarad-teatr.ru/stati/prazdnik-oseni-dlya-detey",
+          "userCanonical": "https://maskarad-teatr.ru/stati/prazdnik-oseni-dlya-detey",
+          "referringUrls": [
+            "https://www.maskarad-teatr.ru/stati"
+          ],
+          "crawledAs": "MOBILE"
+        },
+        "mobileUsabilityResult": {
+          "verdict": "VERDICT_UNSPECIFIED"
+        },
+        "richResultsResult": {
+          "verdict": "PASS",
+          "detectedItems": [
+            {
+              "richResultType": "Строки навигации",
+              "items": [
+                {
+                  "name": "Без названия"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "url": "https://maskarad-teatr.ru/stati/prazdnik-bukvarya-scenariy-dlya-1-klassa",
+      "inspectionResult": {
+        "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=sc-domain:maskarad-teatr.ru&id=0NMfVOxvcje8WOd8gZzK5Q&utm_medium=link&utm_source=api",
+        "indexStatusResult": {
+          "verdict": "PASS",
+          "coverageState": "Страница отправлена и проиндексирована",
+          "robotsTxtState": "ALLOWED",
+          "indexingState": "INDEXING_ALLOWED",
+          "lastCrawlTime": "2026-10-09T16:47:38Z",
+          "pageFetchState": "SUCCESSFUL",
+          "googleCanonical": "https://maskarad-teatr.ru/stati/prazdnik-bukvarya-scenariy-dlya-1-klassa",
+          "userCanonical": "https://maskarad-teatr.ru/stati/prazdnik-bukvarya-scenariy-dlya-1-klassa",
+          "referringUrls": [
+            "https://www.maskarad-teatr.ru/stati"
+          ],
+          "crawledAs": "MOBILE"
+        },
+        "mobileUsabilityResult": {
+          "verdict": "VERDICT_UNSPECIFIED"
+        },
+        "richResultsResult": {
+          "verdict": "PASS",
+          "detectedItems": [
+            {
+              "richResultType": "Строки навигации",
+              "items": [
+                {
+                  "name": "Без названия"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "url": "https://maskarad-teatr.ru/stati/kak-vybrat-spektakl-na-den-rozhdeniya",
+      "inspectionResult": {
+        "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=sc-domain:maskarad-teatr.ru&id=Gl1okw66rz51R9pEMF6tKg&utm_medium=link&utm_source=api",
+        "indexStatusResult": {
+          "verdict": "PASS",
+          "coverageState": "Страница отправлена и проиндексирована",
+          "robotsTxtState": "ALLOWED",
+          "indexingState": "INDEXING_ALLOWED",
+          "lastCrawlTime": "2026-11-16T05:24:41Z",
+          "pageFetchState": "SUCCESSFUL",
+          "googleCanonical": "https://maskarad-teatr.ru/stati/kak-vybrat-spektakl-na-den-rozhdeniya",
+          "userCanonical": "https://maskarad-teatr.ru/stati/kak-vybrat-spektakl-na-den-rozhdeniya",
+          "sitemap": [
+            "https://maskarad-teatr.ru/sitemap.xml"
+          ],
+          "referringUrls": [
+            "https://www.maskarad-teatr.ru/stati"
+          ],
+          "crawledAs": "MOBILE"
+        },
+        "mobileUsabilityResult": {
+          "verdict": "VERDICT_UNSPECIFIED"
+        },
+        "richResultsResult": {
+          "verdict": "PASS",
+          "detectedItems": [
+            {
+              "richResultType": "Строки навигации",
+              "items": [
+                {
+                  "name": "Без названия"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "url": "https://maskarad-teatr.ru/kejsy/piratskiy-den-rozhdeniya-7-let",
+      "inspectionResult": {
+        "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=sc-domain:maskarad-teatr.ru&id=o1d2OdxrHzyalb7q2IIxig&utm_medium=link&utm_source=api",
+        "indexStatusResult": {
+          "verdict": "PASS",
+          "coverageState": "Страница отправлена и проиндексирована",
+          "robotsTxtState": "ALLOWED",
+          "indexingState": "INDEXING_ALLOWED",
+          "lastCrawlTime": "2026-10-09T15:57:19Z",
+          "pageFetchState": "SUCCESSFUL",
+          "googleCanonical": "https://maskarad-teatr.ru/kejsy/piratskiy-den-rozhdeniya-7-let",
+          "userCanonical": "https://maskarad-teatr.ru/kejsy/piratskiy-den-rozhdeniya-7-let",
+          "referringUrls": [
+            "https://www.maskarad-teatr.ru/stati"
+          ],
+          "crawledAs": "MOBILE"
+        },
+        "mobileUsabilityResult": {
+          "verdict": "VERDICT_UNSPECIFIED"
+        },
+        "richResultsResult": {
+          "verdict": "PASS",
+          "detectedItems": [
+            {
+              "richResultType": "Строки навигации",
+              "items": [
+                {
+                  "name": "Без названия"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "url": "https://maskarad-teatr.ru/podboroki/spektakli-dlya-5-7-let",
+      "inspectionResult": {
+        "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=sc-domain:maskarad-teatr.ru&id=A-gGseYuUjXlHAAUcWFGLg&utm_medium=link&utm_source=api",
+        "indexStatusResult": {
+          "verdict": "PASS",
+          "coverageState": "Страница отправлена и проиндексирована",
+          "robotsTxtState": "ALLOWED",
+          "indexingState": "INDEXING_ALLOWED",
+          "lastCrawlTime": "2026-11-25T18:12:05Z",
+          "pageFetchState": "SUCCESSFUL",
+          "googleCanonical": "https://maskarad-teatr.ru/podboroki/spektakli-dlya-5-7-let",
+          "userCanonical": "https://maskarad-teatr.ru/podboroki/spektakli-dlya-5-7-let",
+          "referringUrls": [
+            "https://www.maskarad-teatr.ru/podboroki/spektakli-dlya-5-7-let"
+          ],
+          "crawledAs": "MOBILE"
+        },
+        "mobileUsabilityResult": {
+          "verdict": "VERDICT_UNSPECIFIED"
+        },
+        "richResultsResult": {
+          "verdict": "PASS",
+          "detectedItems": [
+            {
+              "richResultType": "Строки навигации",
+              "items": [
+                {
+                  "name": "Без названия"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "url": "https://maskarad-teatr.ru/podboroki/prazdniki-dlya-detey-3-4-goda",
+      "inspectionResult": {
+        "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=sc-domain:maskarad-teatr.ru&id=yXAyoUtM8lUym2TlEy2T4g&utm_medium=link&utm_source=api",
+        "indexStatusResult": {
+          "verdict": "NEUTRAL",
+          "coverageState": "URL неизвестен Google",
+          "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+          "indexingState": "INDEXING_STATE_UNSPECIFIED",
+          "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+        },
+        "mobileUsabilityResult": {
+          "verdict": "VERDICT_UNSPECIFIED"
+        }
+      }
+    },
+    {
+      "url": "https://maskarad-teatr.ru/stati/detskiy-prazdnik-doma-ili-v-restorane",
+      "inspectionResult": {
+        "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=sc-domain:maskarad-teatr.ru&id=FOLinVJfei-iAEaziZZLMA&utm_medium=link&utm_source=api",
+        "indexStatusResult": {
+          "verdict": "PASS",
+          "coverageState": "Страница отправлена и проиндексирована",
+          "robotsTxtState": "ALLOWED",
+          "indexingState": "INDEXING_ALLOWED",
+          "lastCrawlTime": "2026-10-09T16:27:28Z",
+          "pageFetchState": "SUCCESSFUL",
+          "googleCanonical": "https://maskarad-teatr.ru/stati/detskiy-prazdnik-doma-ili-v-restorane",
+          "userCanonical": "https://maskarad-teatr.ru/stati/detskiy-prazdnik-doma-ili-v-restorane",
+          "referringUrls": [
+            "https://www.maskarad-teatr.ru/stati"
+          ],
+          "crawledAs": "MOBILE"
+        },
+        "mobileUsabilityResult": {
+          "verdict": "VERDICT_UNSPECIFIED"
+        },
+        "richResultsResult": {
+          "verdict": "PASS",
+          "detectedItems": [
+            {
+              "richResultType": "Строки навигации",
+              "items": [
+                {
+                  "name": "Без названия"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "url": "https://maskarad-teatr.ru/kejsy/prazdnik-v-detskom-sadu",
+      "inspectionResult": {
+        "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=sc-domain:maskarad-teatr.ru&id=dANjUGLH53IM5qz5_FPGcQ&utm_medium=link&utm_source=api",
+        "indexStatusResult": {
+          "verdict": "NEUTRAL",
+          "coverageState": "URL неизвестен Google",
+          "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+          "indexingState": "INDEXING_STATE_UNSPECIFIED",
+          "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+        },
+        "mobileUsabilityResult": {
+          "verdict": "VERDICT_UNSPECIFIED"
+        }
+      }
+    },
+    {
+      "url": "https://maskarad-teatr.ru/stati/korporativnaya-elka-dlya-detey-sotrudnikov",
+      "inspectionResult": {
+        "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=sc-domain:maskarad-teatr.ru&id=fCRxEbdWCYUL6pKE3hp84g&utm_medium=link&utm_source=api",
+        "indexStatusResult": {
+          "verdict": "PASS",
+          "coverageState": "Страница отправлена и проиндексирована",
+          "robotsTxtState": "ALLOWED",
+          "indexingState": "INDEXING_ALLOWED",
+          "lastCrawlTime": "2026-11-27T05:38:20Z",
+          "pageFetchState": "SUCCESSFUL",
+          "googleCanonical": "https://maskarad-teatr.ru/stati/korporativnaya-elka-dlya-detey-sotrudnikov",
+          "userCanonical": "https://maskarad-teatr.ru/stati/korporativnaya-elka-dlya-detey-sotrudnikov",
+          "sitemap": [
+            "https://maskarad-teatr.ru/sitemap.xml"
+          ],
+          "referringUrls": [
+            "https://www.maskarad-teatr.ru/stati"
+          ],
+          "crawledAs": "MOBILE"
+        },
+        "mobileUsabilityResult": {
+          "verdict": "VERDICT_UNSPECIFIED"
+        },
+        "richResultsResult": {
+          "verdict": "PASS",
+          "detectedItems": [
+            {
+              "richResultType": "Строки навигации",
+              "items": [
+                {
+                  "name": "Без названия"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "url": "https://maskarad-teatr.ru/podboroki/prazdniki-dlya-detey-8-10-let",
+      "inspectionResult": {
+        "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=sc-domain:maskarad-teatr.ru&id=IPepc373kiUE-_xmvhRQsw&utm_medium=link&utm_source=api",
+        "indexStatusResult": {
+          "verdict": "PASS",
+          "coverageState": "Страница отправлена и проиндексирована",
+          "robotsTxtState": "ALLOWED",
+          "indexingState": "INDEXING_ALLOWED",
+          "lastCrawlTime": "2026-11-03T09:20:48Z",
+          "pageFetchState": "SUCCESSFUL",
+          "googleCanonical": "https://maskarad-teatr.ru/podboroki/prazdniki-dlya-detey-8-10-let",
+          "userCanonical": "https://maskarad-teatr.ru/podboroki/prazdniki-dlya-detey-8-10-let",
+          "referringUrls": [
+            "https://www.maskarad-teatr.ru/podboroki/prazdniki-dlya-detey-8-10-let"
+          ],
+          "crawledAs": "MOBILE"
+        },
+        "mobileUsabilityResult": {
+          "verdict": "VERDICT_UNSPECIFIED"
+        },
+        "richResultsResult": {
+          "verdict": "PASS",
+          "detectedItems": [
+            {
+              "richResultType": "Строки навигации",
+              "items": [
+                {
+                  "name": "Без названия"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "url": "https://maskarad-teatr.ru/stati/prazdnik-v-shkole-kak-sobrat-programmu",
+      "inspectionResult": {
+        "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=sc-domain:maskarad-teatr.ru&id=wBusPIPw5aA5ehQrrTgsHA&utm_medium=link&utm_source=api",
+        "indexStatusResult": {
+          "verdict": "PASS",
+          "coverageState": "Страница отправлена и проиндексирована",
+          "robotsTxtState": "ALLOWED",
+          "indexingState": "INDEXING_ALLOWED",
+          "lastCrawlTime": "2026-10-24T02:28:04Z",
+          "pageFetchState": "SUCCESSFUL",
+          "googleCanonical": "https://maskarad-teatr.ru/stati/prazdnik-v-shkole-kak-sobrat-programmu",
+          "userCanonical": "https://maskarad-teatr.ru/stati/prazdnik-v-shkole-kak-sobrat-programmu",
+          "referringUrls": [
+            "https://www.maskarad-teatr.ru/stati/prazdnik-v-shkole-kak-sobrat-programmu"
+          ],
+          "crawledAs": "MOBILE"
+        },
+        "mobileUsabilityResult": {
+          "verdict": "VERDICT_UNSPECIFIED"
+        },
+        "richResultsResult": {
+          "verdict": "PASS",
+          "detectedItems": [
+            {
+              "richResultType": "Строки навигации",
+              "items": [
+                {
+                  "name": "Без названия"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "url": "https://maskarad-teatr.ru/podboroki/idei-dlya-vypusknogo",
+      "inspectionResult": {
+        "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=sc-domain:maskarad-teatr.ru&id=oAHz1vSdXRLa40DtAmi29Q&utm_medium=link&utm_source=api",
+        "indexStatusResult": {
+          "verdict": "PASS",
+          "coverageState": "Страница отправлена и проиндексирована",
+          "robotsTxtState": "ALLOWED",
+          "indexingState": "INDEXING_ALLOWED",
+          "lastCrawlTime": "2026-11-16T22:48:25Z",
+          "pageFetchState": "SUCCESSFUL",
+          "googleCanonical": "https://maskarad-teatr.ru/podboroki/idei-dlya-vypusknogo",
+          "userCanonical": "https://maskarad-teatr.ru/podboroki/idei-dlya-vypusknogo",
+          "referringUrls": [
+            "https://www.maskarad-teatr.ru/podboroki/idei-dlya-vypusknogo"
+          ],
+          "crawledAs": "MOBILE"
+        },
+        "mobileUsabilityResult": {
+          "verdict": "VERDICT_UNSPECIFIED"
+        },
+        "richResultsResult": {
+          "verdict": "PASS",
+          "detectedItems": [
+            {
+              "richResultType": "Строки навигации",
+              "items": [
+                {
+                  "name": "Без названия"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "url": "https://maskarad-teatr.ru/podboroki/novogodnie-programmy-dlya-detey",
+      "inspectionResult": {
+        "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=sc-domain:maskarad-teatr.ru&id=_oVCf4ylOpdHQ9usIpQgjw&utm_medium=link&utm_source=api",
+        "indexStatusResult": {
+          "verdict": "PASS",
+          "coverageState": "Страница отправлена и проиндексирована",
+          "robotsTxtState": "ALLOWED",
+          "indexingState": "INDEXING_ALLOWED",
+          "lastCrawlTime": "2026-11-27T13:19:39Z",
+          "pageFetchState": "SUCCESSFUL",
+          "googleCanonical": "https://maskarad-teatr.ru/podboroki/novogodnie-programmy-dlya-detey",
+          "userCanonical": "https://maskarad-teatr.ru/podboroki/novogodnie-programmy-dlya-detey",
+          "referringUrls": [
+            "https://www.maskarad-teatr.ru/podboroki/novogodnie-programmy-dlya-detey"
+          ],
+          "crawledAs": "MOBILE"
+        },
+        "mobileUsabilityResult": {
+          "verdict": "VERDICT_UNSPECIFIED"
+        },
+        "richResultsResult": {
+          "verdict": "PASS",
+          "detectedItems": [
+            {
+              "richResultType": "Строки навигации",
+              "items": [
+                {
+                  "name": "Без названия"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "url": "https://maskarad-teatr.ru/stati/animatory-na-dom-kak-vybrat-programmu",
+      "inspectionResult": {
+        "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=sc-domain:maskarad-teatr.ru&id=iXTiet3vBAOzuBlSucDfjA&utm_medium=link&utm_source=api",
+        "indexStatusResult": {
+          "verdict": "PASS",
+          "coverageState": "Страница отправлена и проиндексирована",
+          "robotsTxtState": "ALLOWED",
+          "indexingState": "INDEXING_ALLOWED",
+          "lastCrawlTime": "2026-10-09T16:47:36Z",
+          "pageFetchState": "SUCCESSFUL",
+          "googleCanonical": "https://maskarad-teatr.ru/stati/animatory-na-dom-kak-vybrat-programmu",
+          "userCanonical": "https://maskarad-teatr.ru/stati/animatory-na-dom-kak-vybrat-programmu",
+          "referringUrls": [
+            "https://www.maskarad-teatr.ru/stati"
+          ],
+          "crawledAs": "MOBILE"
+        },
+        "mobileUsabilityResult": {
+          "verdict": "VERDICT_UNSPECIFIED"
+        },
+        "richResultsResult": {
+          "verdict": "PASS",
+          "detectedItems": [
+            {
+              "richResultType": "Строки навигации",
+              "items": [
+                {
+                  "name": "Без названия"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "url": "https://maskarad-teatr.ru/stati/detskiy-prazdnik-v-restorane",
+      "inspectionResult": {
+        "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=sc-domain:maskarad-teatr.ru&id=_W_YT1Ttm69IRnY94xTQiQ&utm_medium=link&utm_source=api",
+        "indexStatusResult": {
+          "verdict": "PASS",
+          "coverageState": "Страница отправлена и проиндексирована",
+          "robotsTxtState": "ALLOWED",
+          "indexingState": "INDEXING_ALLOWED",
+          "lastCrawlTime": "2026-10-09T15:40:23Z",
+          "pageFetchState": "SUCCESSFUL",
+          "googleCanonical": "https://maskarad-teatr.ru/stati/detskiy-prazdnik-v-restorane",
+          "userCanonical": "https://maskarad-teatr.ru/stati/detskiy-prazdnik-v-restorane",
+          "referringUrls": [
+            "https://www.maskarad-teatr.ru/stati"
+          ],
+          "crawledAs": "MOBILE"
+        },
+        "mobileUsabilityResult": {
+          "verdict": "VERDICT_UNSPECIFIED"
+        },
+        "richResultsResult": {
+          "verdict": "PASS",
+          "detectedItems": [
+            {
+              "richResultType": "Строки навигации",
+              "items": [
+                {
+                  "name": "Без названия"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "url": "https://maskarad-teatr.ru/podboroki/prazdniki-dlya-detey-11-13-let",
+      "inspectionResult": {
+        "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=sc-domain:maskarad-teatr.ru&id=6V_7Hoy04jczJzLs9PnW6Q&utm_medium=link&utm_source=api",
+        "indexStatusResult": {
+          "verdict": "NEUTRAL",
+          "coverageState": "Обнаружена, не проиндексирована",
+          "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+          "indexingState": "INDEXING_STATE_UNSPECIFIED",
+          "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+          "sitemap": [
+            "https://maskarad-teatr.ru/sitemap.xml"
+          ],
+          "crawledAs": "CRAWLING_USER_AGENT_UNSPECIFIED"
+        },
+        "mobileUsabilityResult": {
+          "verdict": "VERDICT_UNSPECIFIED"
+        }
+      }
+    },
+    {
+      "url": "https://maskarad-teatr.ru/podboroki/nedorogoy-detskiy-prazdnik",
+      "inspectionResult": {
+        "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=sc-domain:maskarad-teatr.ru&id=-jMmk9D2zbbnArFLhjxjzw&utm_medium=link&utm_source=api",
+        "indexStatusResult": {
+          "verdict": "PASS",
+          "coverageState": "Страница отправлена и проиндексирована",
+          "robotsTxtState": "ALLOWED",
+          "indexingState": "INDEXING_ALLOWED",
+          "lastCrawlTime": "2026-10-09T22:47:50Z",
+          "pageFetchState": "SUCCESSFUL",
+          "googleCanonical": "https://maskarad-teatr.ru/podboroki/nedorogoy-detskiy-prazdnik",
+          "userCanonical": "https://maskarad-teatr.ru/podboroki/nedorogoy-detskiy-prazdnik",
+          "sitemap": [
+            "https://maskarad-teatr.ru/sitemap.xml"
+          ],
+          "referringUrls": [
+            "https://maskarad-teatr.ru/podboroki"
+          ],
+          "crawledAs": "MOBILE"
+        },
+        "mobileUsabilityResult": {
+          "verdict": "VERDICT_UNSPECIFIED"
+        },
+        "richResultsResult": {
+          "verdict": "PASS",
+          "detectedItems": [
+            {
+              "richResultType": "Строки навигации",
+              "items": [
+                {
+                  "name": "Без названия"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "url": "https://maskarad-teatr.ru/stati/detskiy-prazdnik-na-ulitse",
+      "inspectionResult": {
+        "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=sc-domain:maskarad-teatr.ru&id=QSmQCLxFzfpH7RkIzT2Xaw&utm_medium=link&utm_source=api",
+        "indexStatusResult": {
+          "verdict": "PASS",
+          "coverageState": "Страница отправлена и проиндексирована",
+          "robotsTxtState": "ALLOWED",
+          "indexingState": "INDEXING_ALLOWED",
+          "lastCrawlTime": "2026-10-09T15:23:32Z",
+          "pageFetchState": "SUCCESSFUL",
+          "googleCanonical": "https://maskarad-teatr.ru/stati/detskiy-prazdnik-na-ulitse",
+          "userCanonical": "https://maskarad-teatr.ru/stati/detskiy-prazdnik-na-ulitse",
+          "referringUrls": [
+            "https://www.maskarad-teatr.ru/stati"
+          ],
+          "crawledAs": "MOBILE"
+        },
+        "mobileUsabilityResult": {
+          "verdict": "VERDICT_UNSPECIFIED"
+        },
+        "richResultsResult": {
+          "verdict": "PASS",
+          "detectedItems": [
+            {
+              "richResultType": "Строки навигации",
+              "items": [
+                {
+                  "name": "Без названия"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "url": "https://maskarad-teatr.ru/stati/kak-rasschitat-byudzhet-detskogo-prazdnika",
+      "inspectionResult": {
+        "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=sc-domain:maskarad-teatr.ru&id=zzjMtr3UDs3YjNgJ41ziJQ&utm_medium=link&utm_source=api",
+        "indexStatusResult": {
+          "verdict": "PASS",
+          "coverageState": "Страница отправлена и проиндексирована",
+          "robotsTxtState": "ALLOWED",
+          "indexingState": "INDEXING_ALLOWED",
+          "lastCrawlTime": "2026-10-09T17:02:46Z",
+          "pageFetchState": "SUCCESSFUL",
+          "googleCanonical": "https://maskarad-teatr.ru/stati/kak-rasschitat-byudzhet-detskogo-prazdnika",
+          "userCanonical": "https://maskarad-teatr.ru/stati/kak-rasschitat-byudzhet-detskogo-prazdnika",
+          "referringUrls": [
+            "https://www.maskarad-teatr.ru/stati"
+          ],
+          "crawledAs": "MOBILE"
+        },
+        "mobileUsabilityResult": {
+          "verdict": "VERDICT_UNSPECIFIED"
+        },
+        "richResultsResult": {
+          "verdict": "PASS",
+          "detectedItems": [
+            {
+              "richResultType": "Строки навигации",
+              "items": [
+                {
+                  "name": "Без названия"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "url": "https://maskarad-teatr.ru/stati/detskiy-prazdnik-v-torgovom-tsentre",
+      "inspectionResult": {
+        "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=sc-domain:maskarad-teatr.ru&id=STXEXB4OkJGfweQkFgKJvg&utm_medium=link&utm_source=api",
+        "indexStatusResult": {
+          "verdict": "PASS",
+          "coverageState": "Страница отправлена и проиндексирована",
+          "robotsTxtState": "ALLOWED",
+          "indexingState": "INDEXING_ALLOWED",
+          "lastCrawlTime": "2026-10-09T16:22:26Z",
+          "pageFetchState": "SUCCESSFUL",
+          "googleCanonical": "https://maskarad-teatr.ru/stati/detskiy-prazdnik-v-torgovom-tsentre",
+          "userCanonical": "https://maskarad-teatr.ru/stati/detskiy-prazdnik-v-torgovom-tsentre",
+          "sitemap": [
+            "https://maskarad-teatr.ru/sitemap.xml"
+          ],
+          "referringUrls": [
+            "https://www.maskarad-teatr.ru/stati"
+          ],
+          "crawledAs": "MOBILE"
+        },
+        "mobileUsabilityResult": {
+          "verdict": "VERDICT_UNSPECIFIED"
+        },
+        "richResultsResult": {
+          "verdict": "PASS",
+          "detectedItems": [
+            {
+              "richResultType": "Строки навигации",
+              "items": [
+                {
+                  "name": "Без названия"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "url": "https://maskarad-teatr.ru/stati/prazdnik-dlya-klassa",
+      "inspectionResult": {
+        "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=sc-domain:maskarad-teatr.ru&id=VZW9zktKeHFDf7A58jt2Yg&utm_medium=link&utm_source=api",
+        "indexStatusResult": {
+          "verdict": "PASS",
+          "coverageState": "Страница отправлена и проиндексирована",
+          "robotsTxtState": "ALLOWED",
+          "indexingState": "INDEXING_ALLOWED",
+          "lastCrawlTime": "2026-10-12T05:12:34Z",
+          "pageFetchState": "SUCCESSFUL",
+          "googleCanonical": "https://maskarad-teatr.ru/stati/prazdnik-dlya-klassa",
+          "userCanonical": "https://maskarad-teatr.ru/stati/prazdnik-dlya-klassa",
+          "referringUrls": [
+            "https://www.maskarad-teatr.ru/stati/prazdnik-dlya-klassa"
+          ],
+          "crawledAs": "MOBILE"
+        },
+        "mobileUsabilityResult": {
+          "verdict": "VERDICT_UNSPECIFIED"
+        },
+        "richResultsResult": {
+          "verdict": "PASS",
+          "detectedItems": [
+            {
+              "richResultType": "Строки навигации",
+              "items": [
+                {
+                  "name": "Без названия"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "url": "https://maskarad-teatr.ru/podboroki/prazdnik-dlya-devochki",
+      "inspectionResult": {
+        "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=sc-domain:maskarad-teatr.ru&id=67LKHDFiZeQLsl2NRgF4kw&utm_medium=link&utm_source=api",
+        "indexStatusResult": {
+          "verdict": "NEUTRAL",
+          "coverageState": "URL неизвестен Google",
+          "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+          "indexingState": "INDEXING_STATE_UNSPECIFIED",
+          "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+        },
+        "mobileUsabilityResult": {
+          "verdict": "VERDICT_UNSPECIFIED"
+        }
+      }
+    },
+    {
+      "url": "https://maskarad-teatr.ru/podboroki/prazdnik-dlya-malchika",
+      "inspectionResult": {
+        "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=sc-domain:maskarad-teatr.ru&id=5rKrwFYjJV2PzmJIiN6-CA&utm_medium=link&utm_source=api",
+        "indexStatusResult": {
+          "verdict": "PASS",
+          "coverageState": "Страница отправлена и проиндексирована",
+          "robotsTxtState": "ALLOWED",
+          "indexingState": "INDEXING_ALLOWED",
+          "lastCrawlTime": "2026-11-17T17:54:28Z",
+          "pageFetchState": "SUCCESSFUL",
+          "googleCanonical": "https://maskarad-teatr.ru/podboroki/prazdnik-dlya-malchika",
+          "userCanonical": "https://maskarad-teatr.ru/podboroki/prazdnik-dlya-malchika",
+          "sitemap": [
+            "https://maskarad-teatr.ru/sitemap.xml"
+          ],
+          "referringUrls": [
+            "https://maskarad-teatr.ru/podboroki"
+          ],
+          "crawledAs": "MOBILE"
+        },
+        "mobileUsabilityResult": {
+          "verdict": "VERDICT_UNSPECIFIED"
+        },
+        "richResultsResult": {
+          "verdict": "PASS",
+          "detectedItems": [
+            {
+              "richResultType": "Строки навигации",
+              "items": [
+                {
+                  "name": "Без названия"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "url": "https://maskarad-teatr.ru/stati/detskiy-prazdnik-v-parke",
+      "inspectionResult": {
+        "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=sc-domain:maskarad-teatr.ru&id=SDmAH1mBhBy-mQtROzTrIA&utm_medium=link&utm_source=api",
+        "indexStatusResult": {
+          "verdict": "PASS",
+          "coverageState": "Страница отправлена и проиндексирована",
+          "robotsTxtState": "ALLOWED",
+          "indexingState": "INDEXING_ALLOWED",
+          "lastCrawlTime": "2026-10-09T15:10:55Z",
+          "pageFetchState": "SUCCESSFUL",
+          "googleCanonical": "https://maskarad-teatr.ru/stati/detskiy-prazdnik-v-parke",
+          "userCanonical": "https://maskarad-teatr.ru/stati/detskiy-prazdnik-v-parke",
+          "referringUrls": [
+            "https://www.maskarad-teatr.ru/stati"
+          ],
+          "crawledAs": "MOBILE"
+        },
+        "mobileUsabilityResult": {
+          "verdict": "VERDICT_UNSPECIFIED"
+        },
+        "richResultsResult": {
+          "verdict": "PASS",
+          "detectedItems": [
+            {
+              "richResultType": "Строки навигации",
+              "items": [
+                {
+                  "name": "Без названия"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "url": "https://maskarad-teatr.ru/stati/detskiy-prazdnik-zimoy",
+      "inspectionResult": {
+        "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=sc-domain:maskarad-teatr.ru&id=kpfI4RhtqeHZWxsnaBOrGg&utm_medium=link&utm_source=api",
+        "indexStatusResult": {
+          "verdict": "NEUTRAL",
+          "coverageState": "Обнаружена, не проиндексирована",
+          "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+          "indexingState": "INDEXING_STATE_UNSPECIFIED",
+          "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+          "sitemap": [
+            "https://maskarad-teatr.ru/sitemap.xml"
+          ],
+          "referringUrls": [
+            "https://www.maskarad-teatr.ru/stati"
+          ],
+          "crawledAs": "CRAWLING_USER_AGENT_UNSPECIFIED"
+        },
+        "mobileUsabilityResult": {
+          "verdict": "VERDICT_UNSPECIFIED"
+        }
+      }
+    },
+    {
+      "url": "https://maskarad-teatr.ru/stati/detskiy-prazdnik-letom",
+      "inspectionResult": {
+        "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=sc-domain:maskarad-teatr.ru&id=5STn0V1hEsRVxuKGUxcAtg&utm_medium=link&utm_source=api",
+        "indexStatusResult": {
+          "verdict": "PASS",
+          "coverageState": "Страница отправлена и проиндексирована",
+          "robotsTxtState": "ALLOWED",
+          "indexingState": "INDEXING_ALLOWED",
+          "lastCrawlTime": "2026-10-09T15:02:29Z",
+          "pageFetchState": "SUCCESSFUL",
+          "googleCanonical": "https://maskarad-teatr.ru/stati/detskiy-prazdnik-letom",
+          "userCanonical": "https://maskarad-teatr.ru/stati/detskiy-prazdnik-letom",
+          "referringUrls": [
+            "https://www.maskarad-teatr.ru/stati"
+          ],
+          "crawledAs": "MOBILE"
+        },
+        "mobileUsabilityResult": {
+          "verdict": "VERDICT_UNSPECIFIED"
+        },
+        "richResultsResult": {
+          "verdict": "PASS",
+          "detectedItems": [
+            {
+              "richResultType": "Строки навигации",
+              "items": [
+                {
+                  "name": "Без названия"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "url": "https://maskarad-teatr.ru/podboroki/prazdnik-dlya-10-detey",
+      "inspectionResult": {
+        "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=sc-domain:maskarad-teatr.ru&id=J2gg6HmEx-SQpoyDuEwXbA&utm_medium=link&utm_source=api",
+        "indexStatusResult": {
+          "verdict": "PASS",
+          "coverageState": "Страница отправлена и проиндексирована",
+          "robotsTxtState": "ALLOWED",
+          "indexingState": "INDEXING_ALLOWED",
+          "lastCrawlTime": "2026-10-09T20:16:57Z",
+          "pageFetchState": "SUCCESSFUL",
+          "googleCanonical": "https://maskarad-teatr.ru/podboroki/prazdnik-dlya-10-detey",
+          "userCanonical": "https://maskarad-teatr.ru/podboroki/prazdnik-dlya-10-detey",
+          "sitemap": [
+            "https://maskarad-teatr.ru/sitemap.xml"
+          ],
+          "referringUrls": [
+            "https://maskarad-teatr.ru/podboroki/prazdnik-s-master-klassom"
+          ],
+          "crawledAs": "MOBILE"
+        },
+        "mobileUsabilityResult": {
+          "verdict": "VERDICT_UNSPECIFIED"
+        },
+        "richResultsResult": {
+          "verdict": "PASS",
+          "detectedItems": [
+            {
+              "richResultType": "Строки навигации",
+              "items": [
+                {
+                  "name": "Без названия"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "url": "https://maskarad-teatr.ru/podboroki/prazdnik-dlya-20-detey",
+      "inspectionResult": {
+        "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=sc-domain:maskarad-teatr.ru&id=gx3823hwIg7rhDKnVFZBRA&utm_medium=link&utm_source=api",
+        "indexStatusResult": {
+          "verdict": "PASS",
+          "coverageState": "Страница отправлена и проиндексирована",
+          "robotsTxtState": "ALLOWED",
+          "indexingState": "INDEXING_ALLOWED",
+          "lastCrawlTime": "2026-10-10T00:18:20Z",
+          "pageFetchState": "SUCCESSFUL",
+          "googleCanonical": "https://maskarad-teatr.ru/podboroki/prazdnik-dlya-20-detey",
+          "userCanonical": "https://maskarad-teatr.ru/podboroki/prazdnik-dlya-20-detey",
+          "referringUrls": [
+            "https://maskarad-teatr.ru/podboroki"
+          ],
+          "crawledAs": "MOBILE"
+        },
+        "mobileUsabilityResult": {
+          "verdict": "VERDICT_UNSPECIFIED"
+        },
+        "richResultsResult": {
+          "verdict": "PASS",
+          "detectedItems": [
+            {
+              "richResultType": "Строки навигации",
+              "items": [
+                {
+                  "name": "Без названия"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "url": "https://maskarad-teatr.ru/podboroki/prazdnik-s-master-klassom",
+      "inspectionResult": {
+        "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=sc-domain:maskarad-teatr.ru&id=yd_VCH05A8trZuHv_hfsaA&utm_medium=link&utm_source=api",
+        "indexStatusResult": {
+          "verdict": "PASS",
+          "coverageState": "Страница отправлена и проиндексирована",
+          "robotsTxtState": "ALLOWED",
+          "indexingState": "INDEXING_ALLOWED",
+          "lastCrawlTime": "2026-11-27T12:29:40Z",
+          "pageFetchState": "SUCCESSFUL",
+          "googleCanonical": "https://maskarad-teatr.ru/podboroki/prazdnik-s-master-klassom",
+          "userCanonical": "https://maskarad-teatr.ru/podboroki/prazdnik-s-master-klassom",
+          "referringUrls": [
+            "https://maskarad-teatr.ru/stati/programma-dlya-roditeley-i-detey"
+          ],
+          "crawledAs": "MOBILE"
+        },
+        "mobileUsabilityResult": {
+          "verdict": "VERDICT_UNSPECIFIED"
+        },
+        "richResultsResult": {
+          "verdict": "PASS",
+          "detectedItems": [
+            {
+              "richResultType": "Строки навигации",
+              "items": [
+                {
+                  "name": "Без названия"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "url": "https://maskarad-teatr.ru/stati/detskiy-prazdnik-v-lofte",
+      "inspectionResult": {
+        "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=sc-domain:maskarad-teatr.ru&id=ZmnBBBdkHU1r8fv4IPQlXA&utm_medium=link&utm_source=api",
+        "indexStatusResult": {
+          "verdict": "PASS",
+          "coverageState": "Страница отправлена и проиндексирована",
+          "robotsTxtState": "ALLOWED",
+          "indexingState": "INDEXING_ALLOWED",
+          "lastCrawlTime": "2026-10-09T15:15:08Z",
+          "pageFetchState": "SUCCESSFUL",
+          "googleCanonical": "https://maskarad-teatr.ru/stati/detskiy-prazdnik-v-lofte",
+          "userCanonical": "https://maskarad-teatr.ru/stati/detskiy-prazdnik-v-lofte",
+          "referringUrls": [
+            "https://www.maskarad-teatr.ru/stati"
+          ],
+          "crawledAs": "MOBILE"
+        },
+        "mobileUsabilityResult": {
+          "verdict": "VERDICT_UNSPECIFIED"
+        },
+        "richResultsResult": {
+          "verdict": "PASS",
+          "detectedItems": [
+            {
+              "richResultType": "Строки навигации",
+              "items": [
+                {
+                  "name": "Без названия"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "url": "https://maskarad-teatr.ru/stati/detskiy-prazdnik-na-dache",
+      "inspectionResult": {
+        "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=sc-domain:maskarad-teatr.ru&id=1jqld99AdS3lFUV71-e-Yw&utm_medium=link&utm_source=api",
+        "indexStatusResult": {
+          "verdict": "PASS",
+          "coverageState": "Страница отправлена и проиндексирована",
+          "robotsTxtState": "ALLOWED",
+          "indexingState": "INDEXING_ALLOWED",
+          "lastCrawlTime": "2026-11-17T23:52:50Z",
+          "pageFetchState": "SUCCESSFUL",
+          "googleCanonical": "https://maskarad-teatr.ru/stati/detskiy-prazdnik-na-dache",
+          "userCanonical": "https://maskarad-teatr.ru/stati/detskiy-prazdnik-na-dache",
+          "referringUrls": [
+            "https://www.maskarad-teatr.ru/stati"
+          ],
+          "crawledAs": "MOBILE"
+        },
+        "mobileUsabilityResult": {
+          "verdict": "VERDICT_UNSPECIFIED"
+        },
+        "richResultsResult": {
+          "verdict": "PASS",
+          "detectedItems": [
+            {
+              "richResultType": "Строки навигации",
+              "items": [
+                {
+                  "name": "Без названия"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "url": "https://maskarad-teatr.ru/stati/programma-dlya-roditeley-i-detey",
+      "inspectionResult": {
+        "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=sc-domain:maskarad-teatr.ru&id=Ws8Nk9eXV8q5oZG84UOtiA&utm_medium=link&utm_source=api",
+        "indexStatusResult": {
+          "verdict": "PASS",
+          "coverageState": "Страница отправлена и проиндексирована",
+          "robotsTxtState": "ALLOWED",
+          "indexingState": "INDEXING_ALLOWED",
+          "lastCrawlTime": "2026-10-09T16:12:20Z",
+          "pageFetchState": "SUCCESSFUL",
+          "googleCanonical": "https://maskarad-teatr.ru/stati/programma-dlya-roditeley-i-detey",
+          "userCanonical": "https://maskarad-teatr.ru/stati/programma-dlya-roditeley-i-detey",
+          "referringUrls": [
+            "https://www.maskarad-teatr.ru/stati"
+          ],
+          "crawledAs": "MOBILE"
+        },
+        "mobileUsabilityResult": {
+          "verdict": "VERDICT_UNSPECIFIED"
+        },
+        "richResultsResult": {
+          "verdict": "PASS",
+          "detectedItems": [
+            {
+              "richResultType": "Строки навигации",
+              "items": [
+                {
+                  "name": "Без названия"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "url": "https://maskarad-teatr.ru/podboroki/prazdnik-s-akvagrimom",
+      "inspectionResult": {
+        "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=sc-domain:maskarad-teatr.ru&id=iyDPPkhJ3PuBVwykfT8pww&utm_medium=link&utm_source=api",
+        "indexStatusResult": {
+          "verdict": "PASS",
+          "coverageState": "Страница отправлена и проиндексирована",
+          "robotsTxtState": "ALLOWED",
+          "indexingState": "INDEXING_ALLOWED",
+          "lastCrawlTime": "2026-10-09T20:28:33Z",
+          "pageFetchState": "SUCCESSFUL",
+          "googleCanonical": "https://maskarad-teatr.ru/podboroki/prazdnik-s-akvagrimom",
+          "userCanonical": "https://maskarad-teatr.ru/podboroki/prazdnik-s-akvagrimom",
+          "referringUrls": [
+            "https://maskarad-teatr.ru/podboroki"
+          ],
+          "crawledAs": "MOBILE"
+        },
+        "mobileUsabilityResult": {
+          "verdict": "VERDICT_UNSPECIFIED"
+        },
+        "richResultsResult": {
+          "verdict": "PASS",
+          "detectedItems": [
+            {
+              "richResultType": "Строки навигации",
+              "items": [
+                {
+                  "name": "Без названия"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "url": "https://maskarad-teatr.ru/podboroki/prazdnik-s-fokusami",
+      "inspectionResult": {
+        "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=sc-domain:maskarad-teatr.ru&id=5fwcl2UATQdJfc1hjEZXIw&utm_medium=link&utm_source=api",
+        "indexStatusResult": {
+          "verdict": "PASS",
+          "coverageState": "Страница отправлена и проиндексирована",
+          "robotsTxtState": "ALLOWED",
+          "indexingState": "INDEXING_ALLOWED",
+          "lastCrawlTime": "2026-11-10T13:55:21Z",
+          "pageFetchState": "SUCCESSFUL",
+          "googleCanonical": "https://maskarad-teatr.ru/podboroki/prazdnik-s-fokusami",
+          "userCanonical": "https://maskarad-teatr.ru/podboroki/prazdnik-s-fokusami",
+          "crawledAs": "MOBILE"
+        },
+        "mobileUsabilityResult": {
+          "verdict": "VERDICT_UNSPECIFIED"
+        },
+        "richResultsResult": {
+          "verdict": "PASS",
+          "detectedItems": [
+            {
+              "richResultType": "Строки навигации",
+              "items": [
+                {
+                  "name": "Без названия"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "url": "https://maskarad-teatr.ru/stati/animatory-na-vypusknoy",
+      "inspectionResult": {
+        "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=sc-domain:maskarad-teatr.ru&id=QoCP5WNtuIGRe1QfWT-N3A&utm_medium=link&utm_source=api",
+        "indexStatusResult": {
+          "verdict": "PASS",
+          "coverageState": "Страница отправлена и проиндексирована",
+          "robotsTxtState": "ALLOWED",
+          "indexingState": "INDEXING_ALLOWED",
+          "lastCrawlTime": "2026-11-24T20:30:22Z",
+          "pageFetchState": "SUCCESSFUL",
+          "googleCanonical": "https://maskarad-teatr.ru/stati/animatory-na-vypusknoy",
+          "userCanonical": "https://maskarad-teatr.ru/stati/animatory-na-vypusknoy",
+          "sitemap": [
+            "https://maskarad-teatr.ru/sitemap.xml"
+          ],
+          "referringUrls": [
+            "https://www.maskarad-teatr.ru/stati"
+          ],
+          "crawledAs": "MOBILE"
+        },
+        "mobileUsabilityResult": {
+          "verdict": "VERDICT_UNSPECIFIED"
+        },
+        "richResultsResult": {
+          "verdict": "PASS",
+          "detectedItems": [
+            {
+              "richResultType": "Строки навигации",
+              "items": [
+                {
+                  "name": "Без названия"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "url": "https://maskarad-teatr.ru/stati/detskiy-prazdnik-v-kafe",
+      "inspectionResult": {
+        "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=sc-domain:maskarad-teatr.ru&id=GX_uDYv4r1wSBDLarWLI9A&utm_medium=link&utm_source=api",
+        "indexStatusResult": {
+          "verdict": "PASS",
+          "coverageState": "Страница отправлена и проиндексирована",
+          "robotsTxtState": "ALLOWED",
+          "indexingState": "INDEXING_ALLOWED",
+          "lastCrawlTime": "2026-10-09T15:06:42Z",
+          "pageFetchState": "SUCCESSFUL",
+          "googleCanonical": "https://maskarad-teatr.ru/stati/detskiy-prazdnik-v-kafe",
+          "userCanonical": "https://maskarad-teatr.ru/stati/detskiy-prazdnik-v-kafe",
+          "referringUrls": [
+            "https://www.maskarad-teatr.ru/stati"
+          ],
+          "crawledAs": "MOBILE"
+        },
+        "mobileUsabilityResult": {
+          "verdict": "VERDICT_UNSPECIFIED"
+        },
+        "richResultsResult": {
+          "verdict": "PASS",
+          "detectedItems": [
+            {
+              "richResultType": "Строки навигации",
+              "items": [
+                {
+                  "name": "Без названия"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "url": "https://maskarad-teatr.ru/stati/detskiy-prazdnik-v-detskom-tsentre",
+      "inspectionResult": {
+        "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=sc-domain:maskarad-teatr.ru&id=s36oqZqEP3tQ0Y_nRKiyLA&utm_medium=link&utm_source=api",
+        "indexStatusResult": {
+          "verdict": "PASS",
+          "coverageState": "Страница отправлена и проиндексирована",
+          "robotsTxtState": "ALLOWED",
+          "indexingState": "INDEXING_ALLOWED",
+          "lastCrawlTime": "2026-11-08T14:33:19Z",
+          "pageFetchState": "SUCCESSFUL",
+          "googleCanonical": "https://maskarad-teatr.ru/stati/detskiy-prazdnik-v-detskom-tsentre",
+          "userCanonical": "https://maskarad-teatr.ru/stati/detskiy-prazdnik-v-detskom-tsentre",
+          "referringUrls": [
+            "https://www.maskarad-teatr.ru/stati"
+          ],
+          "crawledAs": "MOBILE"
+        },
+        "mobileUsabilityResult": {
+          "verdict": "VERDICT_UNSPECIFIED"
+        },
+        "richResultsResult": {
+          "verdict": "PASS",
+          "detectedItems": [
+            {
+              "richResultType": "Строки навигации",
+              "items": [
+                {
+                  "name": "Без названия"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "url": "https://maskarad-teatr.ru/podboroki/prazdnik-dlya-malyshey-2-3-goda",
+      "inspectionResult": {
+        "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=sc-domain:maskarad-teatr.ru&id=lcD4YKi1NX4qXRdpi1klvA&utm_medium=link&utm_source=api",
+        "indexStatusResult": {
+          "verdict": "PASS",
+          "coverageState": "Страница отправлена и проиндексирована",
+          "robotsTxtState": "ALLOWED",
+          "indexingState": "INDEXING_ALLOWED",
+          "lastCrawlTime": "2026-11-25T23:21:57Z",
+          "pageFetchState": "SUCCESSFUL",
+          "googleCanonical": "https://maskarad-teatr.ru/podboroki/prazdnik-dlya-malyshey-2-3-goda",
+          "userCanonical": "https://maskarad-teatr.ru/podboroki/prazdnik-dlya-malyshey-2-3-goda",
+          "referringUrls": [
+            "https://maskarad-teatr.ru/podboroki"
+          ],
+          "crawledAs": "MOBILE"
+        },
+        "mobileUsabilityResult": {
+          "verdict": "VERDICT_UNSPECIFIED"
+        },
+        "richResultsResult": {
+          "verdict": "PASS",
+          "detectedItems": [
+            {
+              "richResultType": "Строки навигации",
+              "items": [
+                {
+                  "name": "Без названия"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "url": "https://maskarad-teatr.ru/podboroki/prazdnik-so-spektaklem-vmesto-animatorov",
+      "inspectionResult": {
+        "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=sc-domain:maskarad-teatr.ru&id=eN7khro6uAXKtpxDVE2vFQ&utm_medium=link&utm_source=api",
+        "indexStatusResult": {
+          "verdict": "PASS",
+          "coverageState": "Страница отправлена и проиндексирована",
+          "robotsTxtState": "ALLOWED",
+          "indexingState": "INDEXING_ALLOWED",
+          "lastCrawlTime": "2026-11-03T15:19:15Z",
+          "pageFetchState": "SUCCESSFUL",
+          "googleCanonical": "https://maskarad-teatr.ru/podboroki/prazdnik-so-spektaklem-vmesto-animatorov",
+          "userCanonical": "https://maskarad-teatr.ru/podboroki/prazdnik-so-spektaklem-vmesto-animatorov",
+          "referringUrls": [
+            "https://maskarad-teatr.ru/podboroki"
+          ],
+          "crawledAs": "MOBILE"
+        },
+        "mobileUsabilityResult": {
+          "verdict": "VERDICT_UNSPECIFIED"
+        },
+        "richResultsResult": {
+          "verdict": "PASS",
+          "detectedItems": [
+            {
+              "richResultType": "Строки навигации",
+              "items": [
+                {
+                  "name": "Без названия"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "url": "https://maskarad-teatr.ru/stati/semka-filma-s-detmi-na-prazdnike",
+      "inspectionResult": {
+        "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=sc-domain:maskarad-teatr.ru&id=COcvKlAx9HJ1o7EHsGP53Q&utm_medium=link&utm_source=api",
+        "indexStatusResult": {
+          "verdict": "PASS",
+          "coverageState": "Страница отправлена и проиндексирована",
+          "robotsTxtState": "ALLOWED",
+          "indexingState": "INDEXING_ALLOWED",
+          "lastCrawlTime": "2026-11-25T20:53:05Z",
+          "pageFetchState": "SUCCESSFUL",
+          "googleCanonical": "https://maskarad-teatr.ru/stati/semka-filma-s-detmi-na-prazdnike",
+          "userCanonical": "https://maskarad-teatr.ru/stati/semka-filma-s-detmi-na-prazdnike",
+          "referringUrls": [
+            "https://www.maskarad-teatr.ru/stati"
+          ],
+          "crawledAs": "MOBILE"
+        },
+        "mobileUsabilityResult": {
+          "verdict": "VERDICT_UNSPECIFIED"
+        },
+        "richResultsResult": {
+          "verdict": "PASS",
+          "detectedItems": [
+            {
+              "richResultType": "Строки навигации",
+              "items": [
+                {
+                  "name": "Без названия"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

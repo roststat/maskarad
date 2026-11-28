@@ -1,0 +1,30 @@
+{
+  "total": 125,
+  "indexed": 118,
+  "notIndexed": [
+    "https://maskarad-teatr.ru/spektakli/lednikovyy-period",
+    "https://maskarad-teatr.ru/prazdniki/obrazovatelnyy-detskiy-prazdnik",
+    "https://maskarad-teatr.ru/podboroki/prazdniki-dlya-detey-3-4-goda",
+    "https://maskarad-teatr.ru/kejsy/prazdnik-v-detskom-sadu",
+    "https://maskarad-teatr.ru/podboroki/prazdniki-dlya-detey-11-13-let",
+    "https://maskarad-teatr.ru/podboroki/prazdnik-dlya-devochki",
+    "https://maskarad-teatr.ru/stati/detskiy-prazdnik-zimoy"
+  ],
+  "sourcesVerifiedIndexed": [
+    "/prazdniki/detskiy-sad",
+    "/prazdniki/detskiy-den-rozhdeniya",
+    "/prazdniki/shkolnyy-prazdnik",
+    "/spektakli/novogodnyy-ekspress",
+    "/prazdniki/novogodniy-detskiy-prazdnik"
+  ],
+  "graph": {
+    "base": "https://maskarad-teatr.ru",
+    "sitemap_count": 125,
+    "bad_status": {},
+    "reachable_count": 125,
+    "unreachable": [],
+    "without_incoming": [],
+    "broken_link_targets": {},
+    "redirect_link_targets": {}
+  }
+}
