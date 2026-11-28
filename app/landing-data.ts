@@ -738,6 +738,7 @@ export const landingPages = {
       }
     ],
     related: [
+      { href: "/stati/detskiy-prazdnik-zimoy", label: "Как подготовить площадку для зимнего праздника" },
       { href: "/spektakli/novogodnie-spektakli", label: "Выбрать новогодний спектакль" },
       { href: "/prazdniki/korporativnyy-novogodniy-prazdnik", label: "Праздник для детей сотрудников" },
       { href: "/uslugi/master-klassy", label: "Добавить новогодний мастер-класс" }
@@ -784,6 +785,8 @@ export const landingPages = {
       }
     ],
     related: [
+      { href: "/podboroki/prazdnik-dlya-devochki", label: "Идеи праздника для девочки" },
+      { href: "/podboroki/prazdniki-dlya-detey-11-13-let", label: "Праздник для детей 11–13 лет" },
       { href: "/spektakli", label: "Все спектакли" },
       { href: "/uslugi/akvagrim", label: "Аквагрим" },
       { href: "/tseny", label: "Цены и форматы" }
@@ -1290,6 +1293,8 @@ export const landingPages = {
       }
     ],
     related: [
+      { href: "/kejsy/prazdnik-v-detskom-sadu", label: "Пример программы для группы детского сада" },
+      { href: "/podboroki/prazdniki-dlya-detey-3-4-goda", label: "Программы для детей 3–4 лет" },
       { href: "/prazdniki/vypusknoy", label: "Выпускной" },
       { href: "/spektakli/zolushka", label: "Золушка" },
       { href: "/uslugi/master-klassy", label: "Мастер-классы" }
@@ -1336,6 +1341,7 @@ export const landingPages = {
       }
     ],
     related: [
+      { href: "/prazdniki/obrazovatelnyy-detskiy-prazdnik", label: "Образовательный праздник с игровой задачей" },
       { href: "/prazdniki/vypusknoy", label: "Выпускной" },
       { href: "/spektakli/piraty-karibskogo-morya", label: "Пираты карибского моря" },
       { href: "/uslugi/shou-mylnyh-puzyrey", label: "Шоу мыльных пузырей" }
@@ -2349,6 +2355,7 @@ export const landingPages = {
       }
     ],
     related: [
+      { href: "/spektakli/lednikovyy-period", label: "Зимнее приключение «Ледниковый период»" },
       { href: "/spektakli/novogodnie-spektakli", label: "Все новогодние спектакли" },
       { href: "/prazdniki/korporativnyy-novogodniy-prazdnik", label: "Корпоративная елка" },
       { href: "/stati/detskiy-prazdnik-zimoy", label: "Детский праздник зимой" }

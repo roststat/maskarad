@@ -1,0 +1,7 @@
+{
+  "name": "maskarad-search-console-local",
+  "private": true,
+  "type": "module",
+  "scripts": {"auth": "node auth.mjs", "start": "node server.mjs"},
+  "dependencies": {"@modelcontextprotocol/sdk": "^1.0.0", "google-auth-library": "^10.0.0", "zod": "^3.25.0"}
+}
